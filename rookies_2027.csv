@@ -1,49 +1,49 @@
 rank,name,pos,school,avg,sources,best,worst
-1,Jeremiah Smith,WR,Ohio State,1,4,1,1
-2,Drew Mestemaker,QB,Oklahoma State,3,4,2,4
-3,Darian Mensah,QB,Miami,3.8,4,2,5
-4,Charlie Becker,WR,Indiana,4,4,2,6
-5,Jadan Baugh,RB,Florida,4.5,4,2,8
-6,Cam Coleman,WR,Texas,8,4,6,10
-7,KJ Duff,WR,Rutgers,9,4,7,11
-8,Nick Marsh,WR,Indiana,10.2,4,6,18
-9,Dante Moore,QB,Oregon,10.8,4,4,17
-10,Kewan Lacy,RB,Ole Miss,12,4,9,18
-11,CJ Carr,QB,Notre Dame,12.5,4,7,20
-12,Trey'Dez Green,TE,LSU,17,4,13,26
-13,Jamari Johnson,TE,Oregon,18.2,4,12,29
-14,Ryan Coleman-Williams,WR,Alabama,18.2,4,14,22
-15,Arch Manning,QB,Texas,19,3,5,29
-16,Ahmad Hardy,RB,Missouri,19.2,3,12,18
-17,Nate Frazier,RB,Georgia,20.2,4,6,42
-18,Mark Fletcher,RB,Miami,22.8,3,17,22
-19,Trinidad Chambliss,QB,Mississippi,23.2,3,10,16
-20,Isaac Brown,RB,Louisville,24.5,3,19,26
-21,Reed Harris,WR,Arizona State,25,3,9,21
-22,Jayden Maiava,QB,USC,25.2,4,15,38
-23,LaNorris Sellers,QB,South Carolina,26.5,3,16,30
-24,Ryan Wingo,WR,Texas,27.7,3,23,34
-25,LJ Martin,RB,BYU,29,4,25,33
-26,Bryant Wesco,WR,Clemson,29.2,4,19,42
-27,Jackson Harris,WR,LSU,29.2,2,13,15
-28,Julian Sayin,QB,Ohio State,32,3,13,52
-29,Duce Robinson,WR,Florida State,32.7,2,17,36
-30,Jamal Roberts,RB,Missouri,33.5,2,12,21
-31,Mario Craver,WR,Texas A&M,34,2,22,35
-32,Austin Simmons,QB,Missouri,34.2,2,23,25
-33,Justice Haynes,RB,Georgia Tech,35,3,23,58
-34,Deuce Alexander,WR,Ole Miss,35.2,2,16,24
-35,DeSean Bishop,RB,Tennessee,35.3,3,27,50
-36,Hollywood Smothers,RB,Texas,36.3,3,21,55
-37,Wyatt Young,WR,Oklahoma State,37.2,3,22,37
-38,Isaiah Sategna III,WR,Oklahoma,37.3,2,27,40
-39,Raleek Brown,RB,Texas,38.7,2,31,40
-40,Jahiem White,RB,North Texas,39,3,21,71
-41,Dylan Riley,RB,Boise State,39.5,1,24,24
-42,Luke Reynolds,TE,Virginia Tech,42.3,2,35,36
-43,Terrance Carter,TE,Texas Tech,42.5,2,41,44
-44,DJ Vonnahme,TE,Iowa,43,1,28,28
-45,Omarion Miller,WR,Arizona State,43,2,34,39
+1,Jeremiah Smith,WR,Ohio State,1,5,1,1
+2,Charlie Becker,WR,Indiana,2.8,5,2,5
+3,Drew Mestemaker,QB,Oklahoma State,3.2,5,2,4
+4,Jadan Baugh,RB,Florida,4.4,5,2,8
+5,Darian Mensah,QB,Miami,4.6,5,3,6
+6,KJ Duff,WR,Rutgers,8,5,7,10
+7,Nick Marsh,WR,Indiana,10,5,7,18
+8,CJ Carr,QB,Notre Dame,10.4,5,5,20
+9,Dante Moore,QB,Oregon,11.2,5,7,17
+10,Cam Coleman,WR,Texas,11.4,5,6,24
+11,Kewan Lacy,RB,Ole Miss,12.8,5,9,17
+12,Trey'Dez Green,TE,LSU,15.8,5,12,26
+13,Arch Manning,QB,Texas,18,4,5,29
+14,Jamari Johnson,TE,Oregon,19,5,12,28
+15,Nate Frazier,RB,Georgia,20,5,6,42
+16,Ryan Coleman-Williams,WR,Alabama,21.4,5,14,31
+17,Reed Harris,WR,Arizona State,22,4,9,16
+18,LaNorris Sellers,QB,South Carolina,22.6,4,15,30
+19,Mark Fletcher,RB,Miami,23.8,4,18,27
+20,Trinidad Chambliss,QB,Mississippi,23.8,4,10,21
+21,Isaac Brown,RB,Louisville,25,4,19,26
+22,Ahmad Hardy,RB,Missouri,25.4,3,12,18
+23,Jackson Harris,WR,LSU,25.6,3,11,15
+24,Ryan Wingo,WR,Texas,26.2,4,18,32
+25,Jamal Roberts,RB,Missouri,29.2,3,9,21
+26,Austin Simmons,QB,Missouri,29.4,3,14,25
+27,Bryant Wesco,WR,Clemson,30,5,19,42
+28,Jayden Maiava,QB,USC,30.6,4,15,38
+29,LJ Martin,RB,BYU,31,5,25,37
+30,Deuce Alexander,WR,Ole Miss,32.8,3,16,24
+31,Mario Craver,WR,Texas A&M,35,3,22,35
+32,Raleek Brown,RB,Texas,35.2,4,30,40
+33,Julian Sayin,QB,Ohio State,35.8,3,15,52
+34,Wyatt Young,WR,Oklahoma State,35.8,4,22,38
+35,Duce Robinson,WR,Florida State,37.2,2,17,36
+36,Dylan Riley,RB,Boise State,37.4,2,24,26
+37,Luke Reynolds,TE,Virginia Tech,37.8,3,25,36
+38,DeSean Bishop,RB,Tennessee,38.5,3,27,50
+39,Hollywood Smothers,RB,Texas,39.2,3,21,55
+40,Justice Haynes,RB,Georgia Tech,39.8,3,23,58
+41,Isaiah Sategna III,WR,Oklahoma,40.8,2,27,40
+42,TJ Moore,WR,Clemson,42,3,33,44
+43,Terrance Carter,TE,Texas Tech,42,2,41,43
+44,DJ Vonnahme,TE,Iowa,42.5,2,28,38
+45,Jahiem White,RB,North Texas,42.6,3,21,71
 46,Brendan Sorsby,QB,Texas Tech,43.5,2,38,49
-47,TJ Moore,WR,Clemson,44,2,32,44
-48,Antwan Raymond,RB,Rutgers,44.3,1,32,32
+47,Omarion Miller,WR,Arizona State,45,2,37,39
+48,Antwan Raymond,RB,Rutgers,46,1,32,32
