@@ -4,6 +4,8 @@ Weekly NFL fantasy projections for the Draft Assistant app, rebuilt every mornin
 
 - `projections.csv`: one row per active player for the coming week: our PPR projection, expected stats, and what moved it.
 - `updated.txt`: when it last ran.
+- `playoff_underdog.csv`, `playoff_draftkings.csv`: playoff best ball lists. The bracket is played out 500,000 times, and each player is valued by the points he should add to a normal roster in the rounds his team is still in.
+- `playoff_teams.csv`: every team's chance of reaching each round.
 - `pipeline/`: the code. Nothing paid or private goes in this repo.
 
 ## Rookie board (dynasty)
