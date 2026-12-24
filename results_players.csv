@@ -101,7 +101,7 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 1,DAL,Malik Hooker,0,0,0,0,0,0,0,0,0,0,0,0
 1,DEN,Evan Engram,0,0,0,0,0,0,0,4,43,1,0,0
 1,LAC,David Njoku,0,0,0,0,0,0,0,5,58,0,0,0
-1,PIT,T.J. Watt,0,0,0,0,0,0,0,0,0,0,0,0
+1,PIT,T.J. Watt,0,0,0,0,0,0,0,0,0,1,0,0
 1,ARI,Budda Baker,0,0,0,0,0,0,0,0,0,0,0,0
 1,SEA,Cooper Kupp,0,0,0,0,0,0,0,2,35,0,0,0
 1,TB,Alex Anzalone,0,0,0,0,0,0,0,0,0,0,0,0
@@ -1092,7 +1092,7 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 1,DEN,Jonah Coleman,0,0,0,0,0,0,0,0,0,0,0,0
 1,KC,Jadon Canady,0,0,0,0,0,0,0,0,0,0,0,0
 1,KC,R Mason Thomas,0,0,0,0,0,0,0,0,0,0,0,0
-1,TB,Josiah Trotter,0,0,0,0,0,0,0,0,0,0,0,0
+1,TB,Josiah Trotter,0,0,0,0,0,0,0,0,0,1,0,0
 1,JAX,Nate Boerkircher,0,0,0,0,0,0,0,1,9,0,0,0
 1,TEN,Keldric Faulk,0,0,0,0,0,0,0,0,0,0,0,0
 1,NYG,Arvell Reese,0,0,0,0,0,0,0,0,0,0,0,0
@@ -1116,6 +1116,102 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 1,NYJ,Darrell Jackson Jr.,0,0,0,0,0,0,0,0,0,0,0,0
 1,NE,Gabe Jacas,0,0,0,0,0,0,0,0,0,0,0,0
 1,MIN,Brett Thorson,0,0,0,0,0,0,0,0,0,0,0,0
+1,LAC,Brenen Thompson,0,0,0,0,0,0,0,0,0,0,0,0
+1,LAC,Kimani Vidal,0,0,0,0,0,0,0,0,0,0,0,0
+1,LAC,KeAndre Lambert-Smith,0,0,0,0,0,0,0,0,0,0,0,0
+1,ARI,Elijah Higgins,0,0,0,0,0,0,0,0,0,0,0,0
+1,ARI,Jalen Brooks,0,0,0,0,0,0,0,0,0,0,0,0
+1,ARI,Bam Knight,0,0,0,0,0,0,0,0,0,0,0,0
+1,PIT,Germie Bernard,0,0,0,0,0,0,0,0,0,0,0,0
+1,PIT,Robert Tonyan,0,0,0,0,0,0,0,0,0,0,0,0
+1,PIT,Ben Skowronek,0,0,0,0,0,0,0,0,0,0,0,0
+1,ATL,Charlie Woerner,0,0,0,0,0,0,0,0,0,0,0,0
+1,ATL,Austin Hooper,0,0,0,0,0,0,0,0,0,0,0,0
+1,IND,Mo Alie-Cox,0,0,0,0,0,0,0,0,0,0,0,0
+1,IND,Deion Burks,0,0,0,0,0,0,0,0,0,0,0,0
+1,BAL,Josh Cuevas,0,0,0,0,0,0,0,0,0,0,0,0
+1,HOU,British Brooks,0,0,0,0,0,0,0,0,0,0,0,0
+1,BUF,Jackson Hawes,0,0,0,0,0,0,0,0,0,0,0,0
+1,CHI,Sam Roush,0,0,0,0,0,0,0,0,0,0,0,0
+1,CHI,Zavion Thomas,0,0,0,0,0,0,0,0,0,0,0,0
+1,JAX,C.J. Williams,0,0,0,0,0,0,0,0,0,0,0,0
+1,JAX,LeQuint Allen Jr.,0,0,0,0,0,0,0,0,0,0,0,0
+1,CLE,Tylan Wallace,0,0,0,0,0,0,0,0,0,0,0,0
+1,CLE,Isaiah Bond,0,0,0,0,0,0,0,0,0,0,0,0
+1,CLE,Michael Burton,0,0,0,0,0,0,0,0,0,0,0,0
+1,NYG,Chris Manhertz,0,0,0,0,0,0,0,0,0,0,0,0
+1,NYG,Odell Beckham Jr.,0,0,0,0,0,0,0,0,0,0,0,0
+1,KC,Justin Fields,0,0,0,0,0,0,0,0,0,0,0,0
+1,KC,Brashard Smith,0,0,0,0,0,0,0,0,0,0,0,0
+1,DEN,Adam Prentice,0,0,0,0,0,0,0,0,0,0,0,0
+1,MIN,Max Bredeson,0,0,0,0,0,0,0,0,0,0,0,0
+1,MIN,Tai Felton,0,0,0,0,0,0,0,0,0,0,0,0
+1,MIN,Gavin Bartholomew,0,0,0,0,0,0,0,0,0,0,0,0
+1,GB,Mark Redman,0,0,0,0,0,0,0,0,0,0,0,0
+1,GB,Josh Whyle,0,0,0,0,0,0,0,0,0,0,0,0
+1,LV,Ian Thomas,0,0,0,0,0,0,0,0,0,0,0,0
+1,LV,Chris Myarick,0,0,0,0,0,0,0,0,0,0,0,0
+1,MIA,DJ Herman,0,0,0,0,0,0,0,0,0,0,0,0
+1,MIA,Ollie Gordon II,0,0,0,0,0,0,0,0,0,0,0,0
+1,MIA,Ryan Miller,0,0,0,0,0,0,0,0,0,0,0,0
+1,MIA,Seydou Traore,0,0,0,0,0,0,0,0,0,0,0,0
+1,SEA,Elijah Arroyo,0,0,0,0,0,0,0,0,0,0,0,0
+1,SEA,Velus Jones Jr.,0,0,0,0,0,0,0,0,0,0,0,0
+1,NE,Reggie Gilliam,0,0,0,0,0,0,0,0,0,0,0,0
+1,NE,Cameron Latu,0,0,0,0,0,0,0,0,0,0,0,0
+1,NE,Tanner Arkin,0,0,0,0,0,0,0,0,0,0,0,0
+1,DET,Tyler Conklin,0,0,0,0,0,0,0,0,0,0,0,0
+1,DET,Jackson Meeks,0,0,0,0,0,0,0,0,0,0,0,0
+1,NO,Kevin Austin Jr.,0,0,0,0,0,0,0,0,0,0,0,0
+1,TEN,Calvin Ridley,0,0,0,0,0,0,0,0,0,0,0,0
+1,TEN,David Martin-Robinson,0,0,0,0,0,0,0,0,0,0,0,0
+1,TEN,Julius Chestnut,0,0,0,0,0,0,0,0,0,0,0,0
+1,TEN,Kylen Granson,0,0,0,0,0,0,0,0,0,0,0,0
+1,NYJ,Jelani Woods,0,0,0,0,0,0,0,0,0,0,0,0
+1,NYJ,Andrew Beck,0,0,0,0,0,0,0,0,0,0,0,0
+1,NYJ,Isaiah Davis,0,0,0,0,0,0,0,0,0,0,0,0
+1,SF,Kyle Juszczyk,0,0,0,0,0,0,0,0,0,0,0,0
+1,SF,De'Zhaun Stribling,0,0,0,0,0,0,0,0,0,0,0,0
+1,SF,Jake Tonges,0,0,0,0,0,0,0,0,0,0,0,0
+1,CIN,Erick All,0,0,0,0,0,0,0,0,0,0,0,0
+1,CIN,Colbie Young,0,0,0,0,0,0,0,0,0,0,0,0
+1,TB,Payne Durham,0,0,0,0,0,0,0,0,0,0,0,0
+1,TB,Ko Kieft,0,0,0,0,0,0,0,0,0,0,0,0
+1,PHI,Johnny Mundt,0,0,0,0,0,0,0,0,0,0,0,0
+1,PHI,E.J. Jenkins,0,0,0,0,0,0,0,0,0,0,0,0
+1,WAS,Ben Sinnott,0,0,0,0,0,0,0,0,0,0,0,0
+1,ARI,Arizona Cardinals D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+1,ATL,Atlanta Falcons D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+1,BAL,Baltimore Ravens D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+1,BUF,Buffalo Bills D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+1,CAR,Carolina Panthers D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+1,CHI,Chicago Bears D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+1,CIN,Cincinnati Bengals D/ST,0,0,0,0,0,0,0,0,0,1,0,0
+1,CLE,Cleveland Browns D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+1,DAL,Dallas Cowboys D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+1,DEN,Denver Broncos D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+1,DET,Detroit Lions D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+1,GB,Green Bay Packers D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+1,HOU,Houston Texans D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+1,IND,Indianapolis Colts D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+1,JAX,Jacksonville Jaguars D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+1,KC,Kansas City Chiefs D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+1,LA,Los Angeles Rams D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+1,LAC,Los Angeles Chargers D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+1,LV,Las Vegas Raiders D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+1,MIA,Miami Dolphins D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+1,MIN,Minnesota Vikings D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+1,NE,New England Patriots D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+1,NO,New Orleans Saints D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+1,NYG,New York Giants D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+1,NYJ,New York Jets D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+1,PHI,Philadelphia Eagles D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+1,PIT,Pittsburgh Steelers D/ST,0,0,0,0,0,0,0,0,0,1,0,0
+1,SEA,Seattle Seahawks D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+1,SF,San Francisco 49ers D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+1,TB,Tampa Bay Buccaneers D/ST,0,0,0,0,0,0,0,0,0,1,0,0
+1,TEN,Tennessee Titans D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+1,WAS,Washington Commanders D/ST,0,0,0,0,0,0,0,0,0,0,0,0
 2,PIT,Aaron Rodgers,187,0,1,39,23,5,1,0,0,0,0,0
 2,ATL,Nick Folk,0,0,0,0,0,0,0,0,0,0,1,2
 2,BAL,Calais Campbell,0,0,0,0,0,0,0,0,0,0,0,0
@@ -1589,7 +1685,7 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 2,ATL,Drake London,0,0,0,0,0,-2,1,4,51,0,0,0
 2,NO,Chris Olave,0,0,0,0,0,0,0,8,86,1,0,0
 2,DET,Jameson Williams,0,0,0,0,0,0,0,2,33,0,0,0
-2,CAR,Devin Lloyd,0,0,0,0,0,0,0,0,0,0,0,0
+2,CAR,Devin Lloyd,0,0,0,0,0,0,0,0,0,1,0,0
 2,HOU,Jalen Pitre,0,0,0,0,0,0,0,0,0,0,0,0
 2,DAL,George Pickens,0,0,0,0,0,0,0,6,40,0,0,0
 2,BUF,James Cook,0,0,0,0,0,135,21,1,4,1,0,0
@@ -2222,6 +2318,99 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 2,LV,Jermod McCoy,0,0,0,0,0,0,0,0,0,0,0,0
 2,NE,Gabe Jacas,0,0,0,0,0,0,0,0,0,0,0,0
 2,MIN,Brett Thorson,0,0,0,0,0,0,0,0,0,0,0,0
+2,ATL,Nick Muse,0,0,0,0,0,0,0,0,0,0,0,0
+2,HOU,Lewis Bond,0,0,0,0,0,0,0,0,0,0,0,0
+2,HOU,Marlin Klein,0,0,0,0,0,0,0,0,0,0,0,0
+2,HOU,Cade Stover,0,0,0,0,0,0,0,0,0,0,0,0
+2,CIN,Drew Sample,0,0,0,0,0,0,0,0,0,0,0,0
+2,CIN,Mike Gesicki,0,0,0,0,0,0,0,0,0,0,0,0
+2,CIN,Jack Endries,0,0,0,0,0,0,0,0,0,0,0,0
+2,CIN,Tahj Brooks,0,0,0,0,0,0,0,0,0,0,0,0
+2,TB,Jalen McMillan,0,0,0,0,0,0,0,0,0,0,0,0
+2,TB,Payne Durham,0,0,0,0,0,0,0,0,0,0,0,0
+2,TB,Bauer Sharp,0,0,0,0,0,0,0,0,0,0,0,0
+2,TB,Ko Kieft,0,0,0,0,0,0,0,0,0,0,0,0
+2,TB,Sean Tucker,0,0,0,0,0,0,0,0,0,0,0,0
+2,CLE,Tylan Wallace,0,0,0,0,0,0,0,0,0,0,0,0
+2,CLE,Michael Burton,0,0,0,0,0,0,0,0,0,0,0,0
+2,CLE,Carsen Ryan,0,0,0,0,0,0,0,0,0,0,0,0
+2,BUF,Jackson Hawes,0,0,0,0,0,0,0,0,0,0,0,0
+2,BUF,Frank Gore Jr.,0,0,0,0,0,0,0,0,0,0,0,0
+2,DET,Tyler Conklin,0,0,0,0,0,0,0,0,0,0,0,0
+2,DET,Jackson Meeks,0,0,0,0,0,0,0,0,0,0,0,0
+2,NYJ,Mason Taylor,0,0,0,0,0,0,0,0,0,0,0,0
+2,NYJ,Jelani Woods,0,0,0,0,0,0,0,0,0,0,0,0
+2,GB,Mark Redman,0,0,0,0,0,0,0,0,0,0,0,0
+2,GB,Jonnu Smith,0,0,0,0,0,0,0,0,0,0,0,0
+2,GB,Josh Whyle,0,0,0,0,0,0,0,0,0,0,0,0
+2,KC,Jake Briningstool,0,0,0,0,0,0,0,0,0,0,0,0
+2,KC,Cyrus Allen,0,0,0,0,0,0,0,0,0,0,0,0
+2,KC,Ben VanSumeren,0,0,0,0,0,0,0,0,0,0,0,0
+2,IND,Mo Alie-Cox,0,0,0,0,0,0,0,0,0,0,0,0
+2,DEN,Adam Trautman,0,0,0,0,0,0,0,0,0,0,0,0
+2,JAX,Nate Boerkircher,0,0,0,0,0,0,0,0,0,0,0,0
+2,LAC,Gary Jennings,0,0,0,0,0,0,0,0,0,0,0,0
+2,LV,Chris Myarick,0,0,0,0,0,0,0,0,0,0,0,0
+2,MIA,Kevin Coleman Jr.,0,0,0,0,0,0,0,0,0,0,0,0
+2,MIA,Seydou Traore,0,0,0,0,0,0,0,0,0,0,0,0
+2,CHI,Jahdae Walker,0,0,0,0,0,0,0,0,0,0,0,0
+2,CHI,Roschon Johnson,0,0,0,0,0,0,0,0,0,0,0,0
+2,MIN,Max Bredeson,0,0,0,0,0,0,0,0,0,0,0,0
+2,MIN,Tai Felton,0,0,0,0,0,0,0,0,0,0,0,0
+2,MIN,Gavin Bartholomew,0,0,0,0,0,0,0,0,0,0,0,0
+2,MIN,Dillon Bell,0,0,0,0,0,0,0,0,0,0,0,0
+2,BAL,Matthew Hibner,0,0,0,0,0,0,0,0,0,0,0,0
+2,BAL,Josh Cuevas,0,0,0,0,0,0,0,0,0,0,0,0
+2,NO,Treyton Welch,0,0,0,0,0,0,0,0,0,0,0,0
+2,LA,Tyler Higbee,0,0,0,0,0,0,0,0,0,0,0,0
+2,LA,Ronnie Rivers,0,0,0,0,0,0,0,0,0,0,0,0
+2,LA,Max Klare,0,0,0,0,0,0,0,0,0,0,0,0
+2,NYG,Chris Manhertz,0,0,0,0,0,0,0,0,0,0,0,0
+2,NYG,Patrick Ricard,0,0,0,0,0,0,0,0,0,0,0,0
+2,NYG,Odell Beckham Jr.,0,0,0,0,0,0,0,0,0,0,0,0
+2,TEN,David Martin-Robinson,0,0,0,0,0,0,0,0,0,0,0,0
+2,PHI,E.J. Jenkins,0,0,0,0,0,0,0,0,0,0,0,0
+2,PIT,Riley Nowakowski,0,0,0,0,0,0,0,0,0,0,0,0
+2,PIT,Robert Tonyan,0,0,0,0,0,0,0,0,0,0,0,0
+2,ARI,Simi Fehoko,0,0,0,0,0,0,0,0,0,0,0,0
+2,SEA,Brady Russell,0,0,0,0,0,0,0,0,0,0,0,0
+2,SEA,Tory Horton,0,0,0,0,0,0,0,0,0,0,0,0
+2,SEA,Nick Kallerup,0,0,0,0,0,0,0,0,0,0,0,0
+2,DAL,Luke Schoonmaker,0,0,0,0,0,0,0,0,0,0,0,0
+2,DAL,Jonathan Mingo,0,0,0,0,0,0,0,0,0,0,0,0
+2,WAS,John Bates,0,0,0,0,0,0,0,0,0,0,0,0
+2,ARI,Arizona Cardinals D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+2,ATL,Atlanta Falcons D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+2,BAL,Baltimore Ravens D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+2,BUF,Buffalo Bills D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+2,CAR,Carolina Panthers D/ST,0,0,0,0,0,0,0,0,0,1,0,0
+2,CHI,Chicago Bears D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+2,CIN,Cincinnati Bengals D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+2,CLE,Cleveland Browns D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+2,DAL,Dallas Cowboys D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+2,DEN,Denver Broncos D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+2,DET,Detroit Lions D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+2,GB,Green Bay Packers D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+2,HOU,Houston Texans D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+2,IND,Indianapolis Colts D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+2,JAX,Jacksonville Jaguars D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+2,KC,Kansas City Chiefs D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+2,LA,Los Angeles Rams D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+2,LAC,Los Angeles Chargers D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+2,LV,Las Vegas Raiders D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+2,MIA,Miami Dolphins D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+2,MIN,Minnesota Vikings D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+2,NE,New England Patriots D/ST,0,0,0,0,0,0,0,0,0,1,0,0
+2,NO,New Orleans Saints D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+2,NYG,New York Giants D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+2,NYJ,New York Jets D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+2,PHI,Philadelphia Eagles D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+2,PIT,Pittsburgh Steelers D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+2,SEA,Seattle Seahawks D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+2,SF,San Francisco 49ers D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+2,TB,Tampa Bay Buccaneers D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+2,TEN,Tennessee Titans D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+2,WAS,Washington Commanders D/ST,0,0,0,0,0,0,0,0,0,0,0,0
 3,PIT,Aaron Rodgers,292,3,1,34,19,10,3,0,0,0,0,0
 3,ATL,Nick Folk,0,0,0,0,0,0,0,0,0,0,2,2
 3,BAL,Calais Campbell,0,0,0,0,0,0,0,0,0,0,0,0
@@ -2584,7 +2773,7 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 3,BAL,Rashod Bateman,0,0,0,0,0,0,0,2,37,0,0,0
 3,CAR,Chuba Hubbard,0,0,0,0,0,82,19,4,28,0,0,0
 3,SF,Deommodore Lenoir,0,0,0,0,0,0,0,0,0,0,0,0
-3,DEN,Talanoa Hufanga,0,0,0,0,0,0,0,0,0,0,0,0
+3,DEN,Talanoa Hufanga,0,0,0,0,0,0,0,0,0,1,0,0
 3,NYG,Ar'Darius Washington,0,0,0,0,0,0,0,0,0,0,0,0
 3,LA,Alaric Jackson,0,0,0,0,0,0,0,0,0,0,0,0
 3,DEN,Jaylen Waddle,0,0,0,0,0,14,1,2,10,0,0,0
@@ -3120,7 +3309,7 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 3,CIN,Tahj Brooks,0,0,0,0,0,0,0,0,0,0,0,0
 3,JAX,Jalen McLeod,0,0,0,0,0,0,0,0,0,0,0,0
 3,JAX,Rayuan Lane III,0,0,0,0,0,0,0,0,0,0,0,0
-3,WAS,Kain Medrano,0,0,0,0,0,0,0,0,0,0,0,0
+3,WAS,Kain Medrano,0,0,0,0,0,0,0,0,0,1,0,0
 3,LAC,R.J. Mickens,0,0,0,0,0,0,0,0,0,0,0,0
 3,DEN,Jeremy Crawshaw,0,0,0,0,0,0,0,0,0,0,0,0
 3,LV,Cody Lindenberg,0,0,0,0,0,0,0,0,0,0,0,0
@@ -3335,6 +3524,94 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 3,SF,Gracen Halton,0,0,0,0,0,0,0,0,0,0,0,0
 3,CHI,Sam Roush,0,0,0,0,0,0,0,1,16,0,0,0
 3,NE,Gabe Jacas,0,0,0,0,0,0,0,0,0,0,0,0
+3,SF,Jordan James,0,0,0,0,0,0,0,0,0,0,0,0
+3,ARI,Bam Knight,0,0,0,0,0,0,0,0,0,0,0,0
+3,GB,Mark Redman,0,0,0,0,0,0,0,0,0,0,0,0
+3,GB,Josh Whyle,0,0,0,0,0,0,0,0,0,0,0,0
+3,ATL,Charlie Woerner,0,0,0,0,0,0,0,0,0,0,0,0
+3,DAL,Jonathan Mingo,0,0,0,0,0,0,0,0,0,0,0,0
+3,DAL,Hunter Luepke,0,0,0,0,0,0,0,0,0,0,0,0
+3,BAL,Durham Smythe,0,0,0,0,0,0,0,0,0,0,0,0
+3,CLE,Jerry Jeudy,0,0,0,0,0,0,0,0,0,0,0,0
+3,CLE,Blake Whiteheart,0,0,0,0,0,0,0,0,0,0,0,0
+3,CLE,Isaiah Bond,0,0,0,0,0,0,0,0,0,0,0,0
+3,CLE,Jaleel McLaughlin,0,0,0,0,0,0,0,0,0,0,0,0
+3,PIT,Riley Nowakowski,0,0,0,0,0,0,0,0,0,0,0,0
+3,CIN,Erick All,0,0,0,0,0,0,0,0,0,0,0,0
+3,IND,Andrew Ogletree,0,0,0,0,0,0,0,0,0,0,0,0
+3,IND,Deion Burks,0,0,0,0,0,0,0,0,0,0,0,0
+3,IND,Nick Westbrook-Ikhine,0,0,0,0,0,0,0,0,0,0,0,0
+3,HOU,Cade Stover,0,0,0,0,0,0,0,0,0,0,0,0
+3,HOU,Marlin Klein,0,0,0,0,0,0,0,0,0,0,0,0
+3,HOU,British Brooks,0,0,0,0,0,0,0,0,0,0,0,0
+3,MIA,Jalen Tolbert,0,0,0,0,0,0,0,0,0,0,0,0
+3,MIA,Seydou Traore,0,0,0,0,0,0,0,0,0,0,0,0
+3,MIA,Justin Joly,0,0,0,0,0,0,0,0,0,0,0,0
+3,KC,Cyrus Allen,0,0,0,0,0,0,0,0,0,0,0,0
+3,BUF,Josh Palmer,0,0,0,0,0,0,0,0,0,0,0,0
+3,BUF,Ray Davis,0,0,0,0,0,0,0,0,0,0,0,0
+3,BUF,Keleki Latu,0,0,0,0,0,0,0,0,0,0,0,0
+3,LAC,Patrick Herbert,0,0,0,0,0,0,0,0,0,0,0,0
+3,DEN,Adam Trautman,0,0,0,0,0,0,0,0,0,0,0,0
+3,LA,Jordan Whittington,0,0,0,0,0,0,0,0,0,0,0,0
+3,LA,Max Klare,0,0,0,0,0,0,0,0,0,0,0,0
+3,NO,Oscar Delp,0,0,0,0,0,0,0,0,0,0,0,0
+3,NO,Kevin Austin Jr.,0,0,0,0,0,0,0,0,0,0,0,0
+3,LV,Ian Thomas,0,0,0,0,0,0,0,0,0,0,0,0
+3,LV,Jack Bech,0,0,0,0,0,0,0,0,0,0,0,0
+3,TB,Sean Tucker,0,0,0,0,0,0,0,0,0,0,0,0
+3,MIN,Gavin Bartholomew,0,0,0,0,0,0,0,0,0,0,0,0
+3,JAX,Quintin Morris,0,0,0,0,0,0,0,0,0,0,0,0
+3,JAX,Tanner Koziol,0,0,0,0,0,0,0,0,0,0,0,0
+3,JAX,Quinn Ewers,0,0,0,0,0,0,0,0,0,0,0,0
+3,NE,Tanner Arkin,0,0,0,0,0,0,0,0,0,0,0,0
+3,NE,Reggie Gilliam,0,0,0,0,0,0,0,0,0,0,0,0
+3,DET,Tay Martin,0,0,0,0,0,0,0,0,0,0,0,0
+3,NYJ,Andrew Beck,0,0,0,0,0,0,0,0,0,0,0,0
+3,CHI,Jahdae Walker,0,0,0,0,0,0,0,0,0,0,0,0
+3,CHI,Roschon Johnson,0,0,0,0,0,0,0,0,0,0,0,0
+3,PHI,Elijah Moore,0,0,0,0,0,0,0,0,0,0,0,0
+3,WAS,Kaytron Allen,0,0,0,0,0,0,0,0,0,0,0,0
+3,SEA,Elijah Arroyo,0,0,0,0,0,0,0,0,0,0,0,0
+3,SEA,Nick Kallerup,0,0,0,0,0,0,0,0,0,0,0,0
+3,SEA,Velus Jones Jr.,0,0,0,0,0,0,0,0,0,0,0,0
+3,NYG,Patrick Ricard,0,0,0,0,0,0,0,0,0,0,0,0
+3,NYG,Chris Manhertz,0,0,0,0,0,0,0,0,0,0,0,0
+3,NYG,Theo Johnson,0,0,0,0,0,0,0,0,0,0,0,0
+3,TEN,David Martin-Robinson,0,0,0,0,0,0,0,0,0,0,0,0
+3,TEN,Nicholas Singleton,0,0,0,0,0,0,0,0,0,0,0,0
+3,ARI,Arizona Cardinals D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+3,ATL,Atlanta Falcons D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+3,BAL,Baltimore Ravens D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+3,BUF,Buffalo Bills D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+3,CAR,Carolina Panthers D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+3,CHI,Chicago Bears D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+3,CIN,Cincinnati Bengals D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+3,CLE,Cleveland Browns D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+3,DAL,Dallas Cowboys D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+3,DEN,Denver Broncos D/ST,0,0,0,0,0,0,0,0,0,1,0,0
+3,DET,Detroit Lions D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+3,GB,Green Bay Packers D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+3,HOU,Houston Texans D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+3,IND,Indianapolis Colts D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+3,JAX,Jacksonville Jaguars D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+3,KC,Kansas City Chiefs D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+3,LA,Los Angeles Rams D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+3,LAC,Los Angeles Chargers D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+3,LV,Las Vegas Raiders D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+3,MIA,Miami Dolphins D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+3,MIN,Minnesota Vikings D/ST,0,0,0,0,0,0,0,0,0,1,0,0
+3,NE,New England Patriots D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+3,NO,New Orleans Saints D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+3,NYG,New York Giants D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+3,NYJ,New York Jets D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+3,PHI,Philadelphia Eagles D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+3,PIT,Pittsburgh Steelers D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+3,SEA,Seattle Seahawks D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+3,SF,San Francisco 49ers D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+3,TB,Tampa Bay Buccaneers D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+3,TEN,Tennessee Titans D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+3,WAS,Washington Commanders D/ST,0,0,0,0,0,0,0,0,0,1,0,0
 4,PIT,Aaron Rodgers,299,3,2,40,22,0,0,0,0,0,0,0
 4,ATL,Nick Folk,0,0,0,0,0,0,0,0,0,0,1,1
 4,BAL,Calais Campbell,0,0,0,0,0,0,0,0,0,0,0,0
@@ -3982,7 +4259,7 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 4,MIN,Jordan Addison,0,0,0,0,0,-1,1,4,52,0,0,0
 4,GB,Tucker Kraft,0,0,0,0,0,3,1,6,42,1,0,0
 4,IND,Josh Downs,0,0,0,0,0,0,0,3,16,0,0,0
-4,NYG,Deonte Banks,0,0,0,0,0,0,0,0,0,0,0,0
+4,NYG,Deonte Banks,0,0,0,0,0,0,0,0,0,1,0,0
 4,ATL,Sydney Brown,0,0,0,0,0,0,0,0,0,0,0,0
 4,KC,Felix Anudike-Uzomah,0,0,0,0,0,0,0,0,0,0,0,0
 4,ARI,Garrett Williams,0,0,0,0,0,0,0,0,0,0,0,0
@@ -4444,6 +4721,87 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 4,SF,Gracen Halton,0,0,0,0,0,0,0,0,0,0,0,0
 4,CHI,Sam Roush,0,0,0,0,0,0,0,1,8,0,0,0
 4,NE,Gabe Jacas,0,0,0,0,0,0,0,0,0,0,0,0
+4,ARI,Kendrick Bourne,0,0,0,0,0,0,0,0,0,0,0,0
+4,ARI,Bam Knight,0,0,0,0,0,0,0,0,0,0,0,0
+4,NO,Kevin Austin Jr.,0,0,0,0,0,0,0,0,0,0,0,0
+4,ATL,Nick Muse,0,0,0,0,0,0,0,0,0,0,0,0
+4,HOU,Jared Wayne,0,0,0,0,0,0,0,0,0,0,0,0
+4,HOU,Dare Ogunbowale,0,0,0,0,0,0,0,0,0,0,0,0
+4,DAL,Luke Schoonmaker,0,0,0,0,0,0,0,0,0,0,0,0
+4,SF,Jordan Watkins,0,0,0,0,0,0,0,0,0,0,0,0
+4,SF,Malik Turner,0,0,0,0,0,0,0,0,0,0,0,0
+4,DEN,Troy Franklin,0,0,0,0,0,0,0,0,0,0,0,0
+4,DEN,Nate Adkins,0,0,0,0,0,0,0,0,0,0,0,0
+4,DET,Jackson Meeks,0,0,0,0,0,0,0,0,0,0,0,0
+4,TB,Payne Durham,0,0,0,0,0,0,0,0,0,0,0,0
+4,GB,Josh Whyle,0,0,0,0,0,0,0,0,0,0,0,0
+4,WAS,John Bates,0,0,0,0,0,0,0,0,0,0,0,0
+4,WAS,Ben Sinnott,0,0,0,0,0,0,0,0,0,0,0,0
+4,IND,Mo Alie-Cox,0,0,0,0,0,0,0,0,0,0,0,0
+4,CIN,Drew Sample,0,0,0,0,0,0,0,0,0,0,0,0
+4,CIN,Erick All,0,0,0,0,0,0,0,0,0,0,0,0
+4,CIN,Tahj Brooks,0,0,0,0,0,0,0,0,0,0,0,0
+4,CIN,Jack Endries,0,0,0,0,0,0,0,0,0,0,0,0
+4,JAX,Tanner Koziol,0,0,0,0,0,0,0,0,0,0,0,0
+4,LV,Jalen Nailor,0,0,0,0,0,0,0,0,0,0,0,0
+4,KC,Rashee Rice,0,0,0,0,0,0,0,0,0,0,0,0
+4,KC,Brashard Smith,0,0,0,0,0,0,0,0,0,0,0,0
+4,KC,Ben VanSumeren,0,0,0,0,0,0,0,0,0,0,0,0
+4,SEA,Elijah Arroyo,0,0,0,0,0,0,0,0,0,0,0,0
+4,SEA,Velus Jones Jr.,0,0,0,0,0,0,0,0,0,0,0,0
+4,LAC,Hayden Rucci,0,0,0,0,0,0,0,0,0,0,0,0
+4,LAC,Alec Ingold,0,0,0,0,0,0,0,0,0,0,0,0
+4,PHI,Elijah Moore,0,0,0,0,0,0,0,0,0,0,0,0
+4,PHI,Josiah Deguara,0,0,0,0,0,0,0,0,0,0,0,0
+4,LA,Max Klare,0,0,0,0,0,0,0,0,0,0,0,0
+4,MIN,Max Bredeson,0,0,0,0,0,0,0,0,0,0,0,0
+4,MIA,DJ Herman,0,0,0,0,0,0,0,0,0,0,0,0
+4,MIA,Greg Dulcich,0,0,0,0,0,0,0,0,0,0,0,0
+4,MIA,Seydou Traore,0,0,0,0,0,0,0,0,0,0,0,0
+4,BUF,Jackson Hawes,0,0,0,0,0,0,0,0,0,0,0,0
+4,NE,Reggie Gilliam,0,0,0,0,0,0,0,0,0,0,0,0
+4,CHI,Jahdae Walker,0,0,0,0,0,0,0,0,0,0,0,0
+4,CHI,Case Keenum,0,0,0,0,0,0,0,0,0,0,0,0
+4,NYJ,Jeremy Ruckert,0,0,0,0,0,0,0,0,0,0,0,0
+4,NYJ,Malik McClain,0,0,0,0,0,0,0,0,0,0,0,0
+4,CLE,Michael Burton,0,0,0,0,0,0,0,0,0,0,0,0
+4,CLE,Carsen Ryan,0,0,0,0,0,0,0,0,0,0,0,0
+4,PIT,Riley Nowakowski,0,0,0,0,0,0,0,0,0,0,0,0
+4,PIT,Robert Tonyan,0,0,0,0,0,0,0,0,0,0,0,0
+4,BAL,Rasheen Ali,0,0,0,0,0,0,0,0,0,0,0,0
+4,TEN,David Martin-Robinson,0,0,0,0,0,0,0,0,0,0,0,0
+4,ARI,Arizona Cardinals D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+4,ATL,Atlanta Falcons D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+4,BAL,Baltimore Ravens D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+4,BUF,Buffalo Bills D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+4,CAR,Carolina Panthers D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+4,CHI,Chicago Bears D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+4,CIN,Cincinnati Bengals D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+4,CLE,Cleveland Browns D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+4,DAL,Dallas Cowboys D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+4,DEN,Denver Broncos D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+4,DET,Detroit Lions D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+4,GB,Green Bay Packers D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+4,HOU,Houston Texans D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+4,IND,Indianapolis Colts D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+4,JAX,Jacksonville Jaguars D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+4,KC,Kansas City Chiefs D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+4,LA,Los Angeles Rams D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+4,LAC,Los Angeles Chargers D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+4,LV,Las Vegas Raiders D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+4,MIA,Miami Dolphins D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+4,MIN,Minnesota Vikings D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+4,NE,New England Patriots D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+4,NO,New Orleans Saints D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+4,NYG,New York Giants D/ST,0,0,0,0,0,0,0,0,0,1,0,0
+4,NYJ,New York Jets D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+4,PHI,Philadelphia Eagles D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+4,PIT,Pittsburgh Steelers D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+4,SEA,Seattle Seahawks D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+4,SF,San Francisco 49ers D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+4,TB,Tampa Bay Buccaneers D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+4,TEN,Tennessee Titans D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+4,WAS,Washington Commanders D/ST,0,0,0,0,0,0,0,0,0,0,0,0
 5,PIT,Aaron Rodgers,235,3,0,31,22,6,1,0,0,0,0,0
 5,ATL,Nick Folk,0,0,0,0,0,0,0,0,0,0,3,3
 5,BAL,Calais Campbell,0,0,0,0,0,0,0,0,0,0,0,0
@@ -5500,6 +5858,82 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 5,NE,Gabe Jacas,0,0,0,0,0,0,0,0,0,0,0,0
 5,MIA,Seydou Traore,0,0,0,0,0,0,0,0,0,0,0,0
 5,MIN,Brett Thorson,0,0,0,0,0,0,0,0,0,0,0,0
+5,ATL,Chris Blair,0,0,0,0,0,0,0,0,0,0,0,0
+5,ATL,Austin Hooper,0,0,0,0,0,0,0,0,0,0,0,0
+5,BAL,Matthew Hibner,0,0,0,0,0,0,0,0,0,0,0,0
+5,BAL,Nick Vannett,0,0,0,0,0,0,0,0,0,0,0,0
+5,BAL,Chris Moore,0,0,0,0,0,0,0,0,0,0,0,0
+5,LA,Konata Mumpfield,0,0,0,0,0,0,0,0,0,0,0,0
+5,GB,Mark Redman,0,0,0,0,0,0,0,0,0,0,0,0
+5,GB,Jonnu Smith,0,0,0,0,0,0,0,0,0,0,0,0
+5,GB,Josh Whyle,0,0,0,0,0,0,0,0,0,0,0,0
+5,MIA,DJ Herman,0,0,0,0,0,0,0,0,0,0,0,0
+5,MIA,Ryan Miller,0,0,0,0,0,0,0,0,0,0,0,0
+5,MIA,Carlos Washington,0,0,0,0,0,0,0,0,0,0,0,0
+5,CIN,Mitchell Tinsley,0,0,0,0,0,0,0,0,0,0,0,0
+5,NYJ,Jeremy Ruckert,0,0,0,0,0,0,0,0,0,0,0,0
+5,NYJ,Andrew Beck,0,0,0,0,0,0,0,0,0,0,0,0
+5,CLE,Blake Whiteheart,0,0,0,0,0,0,0,0,0,0,0,0
+5,LAC,Scott Matlock,0,0,0,0,0,0,0,0,0,0,0,0
+5,LAC,Alec Ingold,0,0,0,0,0,0,0,0,0,0,0,0
+5,DEN,Adam Trautman,0,0,0,0,0,0,0,0,0,0,0,0
+5,DEN,Nate Adkins,0,0,0,0,0,0,0,0,0,0,0,0
+5,DET,Tyler Conklin,0,0,0,0,0,0,0,0,0,0,0,0
+5,DET,Joshua Dobbs,0,0,0,0,0,0,0,0,0,0,0,0
+5,TEN,Julius Chestnut,0,0,0,0,0,0,0,0,0,0,0,0
+5,HOU,Dare Ogunbowale,0,0,0,0,0,0,0,0,0,0,0,0
+5,PIT,Brandon Smith,0,0,0,0,0,0,0,0,0,0,0,0
+5,PIT,Ben Skowronek,0,0,0,0,0,0,0,0,0,0,0,0
+5,PIT,Robert Tonyan,0,0,0,0,0,0,0,0,0,0,0,0
+5,PIT,Travis Homer,0,0,0,0,0,0,0,0,0,0,0,0
+5,LV,Dareke Young,0,0,0,0,0,0,0,0,0,0,0,0
+5,NO,Cedric Tillman,0,0,0,0,0,0,0,0,0,0,0,0
+5,NO,Treyton Welch,0,0,0,0,0,0,0,0,0,0,0,0
+5,MIN,Max Bredeson,0,0,0,0,0,0,0,0,0,0,0,0
+5,WAS,Van Jefferson,0,0,0,0,0,0,0,0,0,0,0,0
+5,NYG,Patrick Ricard,0,0,0,0,0,0,0,0,0,0,0,0
+5,NYG,Chris Manhertz,0,0,0,0,0,0,0,0,0,0,0,0
+5,NYG,Thomas Fidone II,0,0,0,0,0,0,0,0,0,0,0,0
+5,JAX,Tanner Koziol,0,0,0,0,0,0,0,0,0,0,0,0
+5,PHI,E.J. Jenkins,0,0,0,0,0,0,0,0,0,0,0,0
+5,PHI,Elijah Moore,0,0,0,0,0,0,0,0,0,0,0,0
+5,PHI,Cole Payton,0,0,0,0,0,0,0,0,0,0,0,0
+5,SEA,Tory Horton,0,0,0,0,0,0,0,0,0,0,0,0
+5,SF,Jordan Watkins,0,0,0,0,0,0,0,0,0,0,0,0
+5,SF,Jack Stoll,0,0,0,0,0,0,0,0,0,0,0,0
+5,DAL,Tyler Goodson,0,0,0,0,0,0,0,0,0,0,0,0
+5,TB,Ted Hurst III,0,0,0,0,0,0,0,0,0,0,0,0
+5,TB,Ko Kieft,0,0,0,0,0,0,0,0,0,0,0,0
+5,ARI,Arizona Cardinals D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+5,ATL,Atlanta Falcons D/ST,0,0,0,0,0,0,0,0,0,1,0,0
+5,BAL,Baltimore Ravens D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+5,BUF,Buffalo Bills D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+5,CHI,Chicago Bears D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+5,CIN,Cincinnati Bengals D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+5,CLE,Cleveland Browns D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+5,DAL,Dallas Cowboys D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+5,DEN,Denver Broncos D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+5,DET,Detroit Lions D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+5,GB,Green Bay Packers D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+5,HOU,Houston Texans D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+5,IND,Indianapolis Colts D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+5,JAX,Jacksonville Jaguars D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+5,LA,Los Angeles Rams D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+5,LAC,Los Angeles Chargers D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+5,LV,Las Vegas Raiders D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+5,MIA,Miami Dolphins D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+5,MIN,Minnesota Vikings D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+5,NE,New England Patriots D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+5,NO,New Orleans Saints D/ST,0,0,0,0,0,0,0,0,0,1,0,0
+5,NYG,New York Giants D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+5,NYJ,New York Jets D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+5,PHI,Philadelphia Eagles D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+5,PIT,Pittsburgh Steelers D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+5,SEA,Seattle Seahawks D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+5,SF,San Francisco 49ers D/ST,0,0,0,0,0,0,0,0,0,1,0,0
+5,TB,Tampa Bay Buccaneers D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+5,TEN,Tennessee Titans D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+5,WAS,Washington Commanders D/ST,0,0,0,0,0,0,0,0,0,0,0,0
 6,PIT,Aaron Rodgers,253,2,1,49,33,-1,1,0,0,0,0,0
 6,ATL,Nick Folk,0,0,0,0,0,0,0,0,0,0,0,0
 6,BAL,Calais Campbell,0,0,0,0,0,0,0,0,0,0,0,0
@@ -6481,6 +6915,82 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 6,SF,Gracen Halton,0,0,0,0,0,0,0,0,0,0,0,0
 6,CHI,Sam Roush,0,0,0,0,0,0,0,0,0,0,0,0
 6,NE,Gabe Jacas,0,0,0,0,0,0,0,0,0,0,0,0
+6,LA,Jordan Whittington,0,0,0,0,0,0,0,0,0,0,0,0
+6,LA,Dean Connors,0,0,0,0,0,0,0,0,0,0,0,0
+6,LA,Max Klare,0,0,0,0,0,0,0,0,0,0,0,0
+6,LA,Stetson Bennett,0,0,0,0,0,0,0,0,0,0,0,0
+6,ARI,Teagan Quitoriano,0,0,0,0,0,0,0,0,0,0,0,0
+6,ARI,Reggie Virgil,0,0,0,0,0,0,0,0,0,0,0,0
+6,ARI,Evan Hull,0,0,0,0,0,0,0,0,0,0,0,0
+6,ARI,Shawn Bowman,0,0,0,0,0,0,0,0,0,0,0,0
+6,CLE,Isaiah Bond,0,0,0,0,0,0,0,0,0,0,0,0
+6,CLE,Carsen Ryan,0,0,0,0,0,0,0,0,0,0,0,0
+6,BAL,Nick Vannett,0,0,0,0,0,0,0,0,0,0,0,0
+6,LV,Ian Thomas,0,0,0,0,0,0,0,0,0,0,0,0
+6,CAR,Anthony Tyus III,0,0,0,0,0,0,0,0,0,0,0,0
+6,ATL,Charlie Woerner,0,0,0,0,0,0,0,0,0,0,0,0
+6,GB,Mark Redman,0,0,0,0,0,0,0,0,0,0,0,0
+6,GB,Josh Whyle,0,0,0,0,0,0,0,0,0,0,0,0
+6,GB,Jonnu Smith,0,0,0,0,0,0,0,0,0,0,0,0
+6,DAL,Luke Schoonmaker,0,0,0,0,0,0,0,0,0,0,0,0
+6,JAX,Tanner Koziol,0,0,0,0,0,0,0,0,0,0,0,0
+6,JAX,Quintin Morris,0,0,0,0,0,0,0,0,0,0,0,0
+6,KC,Jake Briningstool,0,0,0,0,0,0,0,0,0,0,0,0
+6,KC,Justin Watson,0,0,0,0,0,0,0,0,0,0,0,0
+6,KC,Ben VanSumeren,0,0,0,0,0,0,0,0,0,0,0,0
+6,KC,Brashard Smith,0,0,0,0,0,0,0,0,0,0,0,0
+6,LAC,Scott Matlock,0,0,0,0,0,0,0,0,0,0,0,0
+6,NYG,Patrick Ricard,0,0,0,0,0,0,0,0,0,0,0,0
+6,NYG,Cam Skattebo,0,0,0,0,0,0,0,0,0,0,0,0
+6,NO,Cedric Tillman,0,0,0,0,0,0,0,0,0,0,0,0
+6,NO,Treyton Welch,0,0,0,0,0,0,0,0,0,0,0,0
+6,NO,Spencer Rattler,0,0,0,0,0,0,0,0,0,0,0,0
+6,NYJ,Jeremy Ruckert,0,0,0,0,0,0,0,0,0,0,0,0
+6,NYJ,Andrew Beck,0,0,0,0,0,0,0,0,0,0,0,0
+6,NYJ,Malik McClain,0,0,0,0,0,0,0,0,0,0,0,0
+6,TB,Payne Durham,0,0,0,0,0,0,0,0,0,0,0,0
+6,PIT,Robert Tonyan,0,0,0,0,0,0,0,0,0,0,0,0
+6,PIT,Brandon Johnson,0,0,0,0,0,0,0,0,0,0,0,0
+6,DEN,Adam Trautman,0,0,0,0,0,0,0,0,0,0,0,0
+6,DEN,Nate Adkins,0,0,0,0,0,0,0,0,0,0,0,0
+6,DEN,Lil'Jordan Humphrey,0,0,0,0,0,0,0,0,0,0,0,0
+6,SEA,Nick Kallerup,0,0,0,0,0,0,0,0,0,0,0,0
+6,SEA,Elijah Arroyo,0,0,0,0,0,0,0,0,0,0,0,0
+6,IND,Andrew Ogletree,0,0,0,0,0,0,0,0,0,0,0,0
+6,TEN,Gunnar Helm,0,0,0,0,0,0,0,0,0,0,0,0
+6,TEN,David Martin-Robinson,0,0,0,0,0,0,0,0,0,0,0,0
+6,TEN,Michael Carter,0,0,0,0,0,0,0,0,0,0,0,0
+6,SF,Malik Turner,0,0,0,0,0,0,0,0,0,0,0,0
+6,SF,Brayden Willis,0,0,0,0,0,0,0,0,0,0,0,0
+6,WAS,Ben Sinnott,0,0,0,0,0,0,0,0,0,0,0,0
+6,ARI,Arizona Cardinals D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+6,ATL,Atlanta Falcons D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+6,BAL,Baltimore Ravens D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+6,BUF,Buffalo Bills D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+6,CAR,Carolina Panthers D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+6,CHI,Chicago Bears D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+6,CLE,Cleveland Browns D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+6,DAL,Dallas Cowboys D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+6,DEN,Denver Broncos D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+6,GB,Green Bay Packers D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+6,HOU,Houston Texans D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+6,IND,Indianapolis Colts D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+6,JAX,Jacksonville Jaguars D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+6,KC,Kansas City Chiefs D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+6,LA,Los Angeles Rams D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+6,LAC,Los Angeles Chargers D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+6,LV,Las Vegas Raiders D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+6,NE,New England Patriots D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+6,NO,New Orleans Saints D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+6,NYG,New York Giants D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+6,NYJ,New York Jets D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+6,PHI,Philadelphia Eagles D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+6,PIT,Pittsburgh Steelers D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+6,SEA,Seattle Seahawks D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+6,SF,San Francisco 49ers D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+6,TB,Tampa Bay Buccaneers D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+6,TEN,Tennessee Titans D/ST,0,0,0,0,0,0,0,0,0,1,0,0
+6,WAS,Washington Commanders D/ST,0,0,0,0,0,0,0,0,0,0,0,0
 7,PIT,Aaron Rodgers,212,1,0,30,19,6,3,0,0,0,0,0
 7,ATL,Nick Folk,0,0,0,0,0,0,0,0,0,0,3,3
 7,BAL,Calais Campbell,0,0,0,0,0,0,0,0,0,0,0,0
@@ -7439,6 +7949,91 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 7,NE,Gabe Jacas,0,0,0,0,0,0,0,0,0,0,0,0
 7,MIA,Seydou Traore,0,0,0,0,0,0,0,0,0,0,0,0
 7,MIN,Brett Thorson,0,0,0,0,0,0,0,0,0,0,0,0
+7,BAL,Devontez Walker,0,0,0,0,0,0,0,0,0,0,0,0
+7,BAL,Nick Vannett,0,0,0,0,0,0,0,0,0,0,0,0
+7,CIN,Jack Endries,0,0,0,0,0,0,0,0,0,0,0,0
+7,CIN,Colbie Young,0,0,0,0,0,0,0,0,0,0,0,0
+7,CIN,Joe Flacco,0,0,0,0,0,0,0,0,0,0,0,0
+7,TEN,David Martin-Robinson,0,0,0,0,0,0,0,0,0,0,0,0
+7,TEN,Kalel Mullings,0,0,0,0,0,0,0,0,0,0,0,0
+7,TEN,K.J. Osborn,0,0,0,0,0,0,0,0,0,0,0,0
+7,CLE,Blake Whiteheart,0,0,0,0,0,0,0,0,0,0,0,0
+7,CLE,Tylan Wallace,0,0,0,0,0,0,0,0,0,0,0,0
+7,CLE,Michael Burton,0,0,0,0,0,0,0,0,0,0,0,0
+7,CLE,Isaiah Bond,0,0,0,0,0,0,0,0,0,0,0,0
+7,CLE,Carsen Ryan,0,0,0,0,0,0,0,0,0,0,0,0
+7,PHI,Johnny Mundt,0,0,0,0,0,0,0,0,0,0,0,0
+7,PHI,Grant Calcaterra,0,0,0,0,0,0,0,0,0,0,0,0
+7,DAL,Luke Schoonmaker,0,0,0,0,0,0,0,0,0,0,0,0
+7,DAL,Camden Brown,0,0,0,0,0,0,0,0,0,0,0,0
+7,ARI,Teagan Quitoriano,0,0,0,0,0,0,0,0,0,0,0,0
+7,ARI,Simi Fehoko,0,0,0,0,0,0,0,0,0,0,0,0
+7,ARI,Reggie Virgil,0,0,0,0,0,0,0,0,0,0,0,0
+7,ARI,Evan Hull,0,0,0,0,0,0,0,0,0,0,0,0
+7,DET,Brock Wright,0,0,0,0,0,0,0,0,0,0,0,0
+7,DET,Skyler Gill-Howard,0,0,0,0,0,0,0,0,0,0,0,0
+7,DET,Tay Martin,0,0,0,0,0,0,0,0,0,0,0,0
+7,GB,Pierre Strong,0,0,0,0,0,0,0,0,0,0,0,0
+7,GB,Josh Whyle,0,0,0,0,0,0,0,0,0,0,0,0
+7,MIN,Ben Yurosek,0,0,0,0,0,0,0,0,0,0,0,0
+7,IND,Pharaoh Brown,0,0,0,0,0,0,0,0,0,0,0,0
+7,SEA,Nick Kallerup,0,0,0,0,0,0,0,0,0,0,0,0
+7,KC,Jake Briningstool,0,0,0,0,0,0,0,0,0,0,0,0
+7,KC,Jared Wiley,0,0,0,0,0,0,0,0,0,0,0,0
+7,KC,Jaydn Ott,0,0,0,0,0,0,0,0,0,0,0,0
+7,LV,Dareke Young,0,0,0,0,0,0,0,0,0,0,0,0
+7,LA,Tutu Atwell,0,0,0,0,0,0,0,0,0,0,0,0
+7,LA,CJ Daniels,0,0,0,0,0,0,0,0,0,0,0,0
+7,LA,Dean Connors,0,0,0,0,0,0,0,0,0,0,0,0
+7,NYJ,Tim Patrick,0,0,0,0,0,0,0,0,0,0,0,0
+7,MIA,DJ Herman,0,0,0,0,0,0,0,0,0,0,0,0
+7,MIA,Will Kacmarek,0,0,0,0,0,0,0,0,0,0,0,0
+7,MIA,Jared Wayne,0,0,0,0,0,0,0,0,0,0,0,0
+7,MIA,Kaytron Allen,0,0,0,0,0,0,0,0,0,0,0,0
+7,CHI,Sam Roush,0,0,0,0,0,0,0,0,0,0,0,0
+7,NE,Cameron Latu,0,0,0,0,0,0,0,0,0,0,0,0
+7,HOU,Foster Moreau,0,0,0,0,0,0,0,0,0,0,0,0
+7,HOU,Dare Ogunbowale,0,0,0,0,0,0,0,0,0,0,0,0
+7,NYG,Patrick Ricard,0,0,0,0,0,0,0,0,0,0,0,0
+7,NYG,Chris Manhertz,0,0,0,0,0,0,0,0,0,0,0,0
+7,NYG,Jalin Hyatt,0,0,0,0,0,0,0,0,0,0,0,0
+7,NO,CJ Donaldson,0,0,0,0,0,0,0,0,0,0,0,0
+7,NO,Cedric Tillman,0,0,0,0,0,0,0,0,0,0,0,0
+7,PIT,Brandon Johnson,0,0,0,0,0,0,0,0,0,0,0,0
+7,PIT,Robert Tonyan,0,0,0,0,0,0,0,0,0,0,0,0
+7,PIT,Riley Nowakowski,0,0,0,0,0,0,0,0,0,0,0,0
+7,SF,Christian Kirk,0,0,0,0,0,0,0,0,0,0,0,0
+7,SF,Brayden Willis,0,0,0,0,0,0,0,0,0,0,0,0
+7,CAR,Feleipe Franks,0,0,0,0,0,0,0,0,0,0,0,0
+7,TB,Payne Durham,0,0,0,0,0,0,0,0,0,0,0,0
+7,ARI,Arizona Cardinals D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+7,ATL,Atlanta Falcons D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+7,BAL,Baltimore Ravens D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+7,CAR,Carolina Panthers D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+7,CHI,Chicago Bears D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+7,CIN,Cincinnati Bengals D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+7,CLE,Cleveland Browns D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+7,DAL,Dallas Cowboys D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+7,DEN,Denver Broncos D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+7,DET,Detroit Lions D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+7,GB,Green Bay Packers D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+7,HOU,Houston Texans D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+7,IND,Indianapolis Colts D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+7,KC,Kansas City Chiefs D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+7,LA,Los Angeles Rams D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+7,LV,Las Vegas Raiders D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+7,MIA,Miami Dolphins D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+7,MIN,Minnesota Vikings D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+7,NE,New England Patriots D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+7,NO,New Orleans Saints D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+7,NYG,New York Giants D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+7,NYJ,New York Jets D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+7,PHI,Philadelphia Eagles D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+7,PIT,Pittsburgh Steelers D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+7,SEA,Seattle Seahawks D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+7,SF,San Francisco 49ers D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+7,TB,Tampa Bay Buccaneers D/ST,0,0,0,0,0,0,0,0,0,1,0,0
+7,TEN,Tennessee Titans D/ST,0,0,0,0,0,0,0,0,0,0,0,0
 8,PIT,Aaron Rodgers,172,0,1,25,13,0,0,0,0,0,0,0
 8,ATL,Nick Folk,0,0,0,0,0,0,0,0,0,0,0,1
 8,LA,Matthew Stafford,157,1,1,25,17,0,0,0,0,0,0,0
@@ -8210,7 +8805,7 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 8,IND,Tim Smith,0,0,0,0,0,0,0,0,0,0,0,0
 8,CIN,Tahj Brooks,0,0,0,0,0,0,0,0,0,0,0,0
 8,JAX,Jalen McLeod,0,0,0,0,0,0,0,0,0,0,0,0
-8,JAX,Rayuan Lane III,0,0,0,0,0,0,0,0,0,0,0,0
+8,JAX,Rayuan Lane III,0,0,0,0,0,0,0,0,0,1,0,0
 8,WAS,Kain Medrano,0,0,0,0,0,0,0,0,0,0,0,0
 8,ARI,Hayden Conner,0,0,0,0,0,0,0,0,0,0,0,0
 8,LAC,R.J. Mickens,0,0,0,0,0,0,0,0,0,0,0,0
@@ -8419,6 +9014,94 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 8,NE,Gabe Jacas,0,0,0,0,0,0,0,0,0,0,0,0
 8,MIA,Seydou Traore,0,0,0,0,0,0,0,0,0,0,0,0
 8,MIN,Brett Thorson,0,0,0,0,0,0,0,0,0,0,0,0
+8,DAL,Jake Ferguson,0,0,0,0,0,0,0,0,0,0,0,0
+8,DAL,Camden Brown,0,0,0,0,0,0,0,0,0,0,0,0
+8,ARI,Teagan Quitoriano,0,0,0,0,0,0,0,0,0,0,0,0
+8,TB,Cade Otton,0,0,0,0,0,0,0,0,0,0,0,0
+8,TB,Payne Durham,0,0,0,0,0,0,0,0,0,0,0,0
+8,TB,David Sills,0,0,0,0,0,0,0,0,0,0,0,0
+8,TB,Bauer Sharp,0,0,0,0,0,0,0,0,0,0,0,0
+8,TB,Kameron Johnson,0,0,0,0,0,0,0,0,0,0,0,0
+8,ATL,Chris Blair,0,0,0,0,0,0,0,0,0,0,0,0
+8,BAL,Nick Vannett,0,0,0,0,0,0,0,0,0,0,0,0
+8,BAL,Devontez Walker,0,0,0,0,0,0,0,0,0,0,0,0
+8,GB,Mark Redman,0,0,0,0,0,0,0,0,0,0,0,0
+8,GB,Josh Whyle,0,0,0,0,0,0,0,0,0,0,0,0
+8,CAR,Feleipe Franks,0,0,0,0,0,0,0,0,0,0,0,0
+8,SEA,Eric Saubert,0,0,0,0,0,0,0,0,0,0,0,0
+8,SEA,Nick Kallerup,0,0,0,0,0,0,0,0,0,0,0,0
+8,SEA,Emanuel Wilson,0,0,0,0,0,0,0,0,0,0,0,0
+8,SEA,Montorie Foster Jr,0,0,0,0,0,0,0,0,0,0,0,0
+8,CHI,Sam Roush,0,0,0,0,0,0,0,0,0,0,0,0
+8,CHI,Stephen Carlson,0,0,0,0,0,0,0,0,0,0,0,0
+8,PIT,Brandon Smith,0,0,0,0,0,0,0,0,0,0,0,0
+8,PIT,Robert Tonyan,0,0,0,0,0,0,0,0,0,0,0,0
+8,PIT,Mason Rudolph,0,0,0,0,0,0,0,0,0,0,0,0
+8,PIT,Lew Nichols III,0,0,0,0,0,0,0,0,0,0,0,0
+8,PIT,Travis Homer,0,0,0,0,0,0,0,0,0,0,0,0
+8,CLE,Michael Burton,0,0,0,0,0,0,0,0,0,0,0,0
+8,CLE,Jaleel McLaughlin,0,0,0,0,0,0,0,0,0,0,0,0
+8,CLE,Carsen Ryan,0,0,0,0,0,0,0,0,0,0,0,0
+8,IND,Mo Alie-Cox,0,0,0,0,0,0,0,0,0,0,0,0
+8,IND,Will Mallory,0,0,0,0,0,0,0,0,0,0,0,0
+8,KC,Jared Wiley,0,0,0,0,0,0,0,0,0,0,0,0
+8,LA,Max Klare,0,0,0,0,0,0,0,0,0,0,0,0
+8,LA,CJ Daniels,0,0,0,0,0,0,0,0,0,0,0,0
+8,LA,Dean Connors,0,0,0,0,0,0,0,0,0,0,0,0
+8,LAC,Hayden Rucci,0,0,0,0,0,0,0,0,0,0,0,0
+8,NYJ,Omar Cooper Jr.,0,0,0,0,0,0,0,0,0,0,0,0
+8,NYJ,Jeremy Ruckert,0,0,0,0,0,0,0,0,0,0,0,0
+8,NYJ,Andrew Beck,0,0,0,0,0,0,0,0,0,0,0,0
+8,NYJ,Malik McClain,0,0,0,0,0,0,0,0,0,0,0,0
+8,NYJ,Kene Nwangwu,0,0,0,0,0,0,0,0,0,0,0,0
+8,LV,Ian Thomas,0,0,0,0,0,0,0,0,0,0,0,0
+8,LV,Jack Bech,0,0,0,0,0,0,0,0,0,0,0,0
+8,LV,Cody White,0,0,0,0,0,0,0,0,0,0,0,0
+8,DET,Brock Wright,0,0,0,0,0,0,0,0,0,0,0,0
+8,DET,Isaac TeSlaa,0,0,0,0,0,0,0,0,0,0,0,0
+8,MIN,Max Bredeson,0,0,0,0,0,0,0,0,0,0,0,0
+8,MIN,Tai Felton,0,0,0,0,0,0,0,0,0,0,0,0
+8,MIN,Gavin Bartholomew,0,0,0,0,0,0,0,0,0,0,0,0
+8,MIA,DJ Herman,0,0,0,0,0,0,0,0,0,0,0,0
+8,NE,Cameron Latu,0,0,0,0,0,0,0,0,0,0,0,0
+8,NE,Ryan Miller,0,0,0,0,0,0,0,0,0,0,0,0
+8,WAS,Ben Sinnott,0,0,0,0,0,0,0,0,0,0,0,0
+8,PHI,Elijah Moore,0,0,0,0,0,0,0,0,0,0,0,0
+8,PHI,Johnny Mundt,0,0,0,0,0,0,0,0,0,0,0,0
+8,PHI,Grant Calcaterra,0,0,0,0,0,0,0,0,0,0,0,0
+8,CIN,Drew Sample,0,0,0,0,0,0,0,0,0,0,0,0
+8,CIN,Colbie Young,0,0,0,0,0,0,0,0,0,0,0,0
+8,CIN,Cam Grandy,0,0,0,0,0,0,0,0,0,0,0,0
+8,TEN,Michael Carter,0,0,0,0,0,0,0,0,0,0,0,0
+8,TEN,Nicholas Singleton,0,0,0,0,0,0,0,0,0,0,0,0
+8,ARI,Arizona Cardinals D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+8,ATL,Atlanta Falcons D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+8,BAL,Baltimore Ravens D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+8,BUF,Buffalo Bills D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+8,CAR,Carolina Panthers D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+8,CHI,Chicago Bears D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+8,CIN,Cincinnati Bengals D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+8,CLE,Cleveland Browns D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+8,DAL,Dallas Cowboys D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+8,DEN,Denver Broncos D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+8,DET,Detroit Lions D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+8,GB,Green Bay Packers D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+8,IND,Indianapolis Colts D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+8,JAX,Jacksonville Jaguars D/ST,0,0,0,0,0,0,0,0,0,1,0,0
+8,KC,Kansas City Chiefs D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+8,LA,Los Angeles Rams D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+8,LAC,Los Angeles Chargers D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+8,LV,Las Vegas Raiders D/ST,0,0,0,0,0,0,0,0,0,1,0,0
+8,MIA,Miami Dolphins D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+8,MIN,Minnesota Vikings D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+8,NE,New England Patriots D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+8,NYJ,New York Jets D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+8,PHI,Philadelphia Eagles D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+8,PIT,Pittsburgh Steelers D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+8,SEA,Seattle Seahawks D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+8,TB,Tampa Bay Buccaneers D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+8,TEN,Tennessee Titans D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+8,WAS,Washington Commanders D/ST,0,0,0,0,0,0,0,0,0,0,0,0
 9,ATL,Nick Folk,0,0,0,0,0,0,0,0,0,0,1,2
 9,BAL,Calais Campbell,0,0,0,0,0,0,0,0,0,0,0,0
 9,LA,Matthew Stafford,228,1,1,43,26,1,1,0,0,0,0,0
@@ -8682,7 +9365,7 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 9,CLE,Grant Delpit,0,0,0,0,0,0,0,0,0,0,0,0
 9,ATL,A.J. Terrell,0,0,0,0,0,0,0,0,0,0,0,0
 9,WAS,K'Lavon Chaisson,0,0,0,0,0,0,0,0,0,0,0,0
-9,CHI,Jaylon Johnson,0,0,0,0,0,0,0,0,0,0,0,0
+9,CHI,Jaylon Johnson,0,0,0,0,0,0,0,0,0,1,0,0
 9,LV,Jeremy Chinn,0,0,0,0,0,0,0,0,0,0,0,0
 9,CAR,Trevis Gipson,0,0,0,0,0,0,0,0,0,0,0,0
 9,CLE,Daniel Thomas,0,0,0,0,0,0,0,0,0,0,0,0
@@ -9375,7 +10058,7 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 9,ARI,Reggie Virgil,0,0,0,0,0,0,0,1,25,0,0,0
 9,WAS,Joshua Josephs,0,0,0,0,0,0,0,0,0,0,0,0
 9,CAR,Zakee Wheatley,0,0,0,0,0,0,0,0,0,0,0,0
-9,SF,Jaden Dugger,0,0,0,0,0,0,0,0,0,0,0,0
+9,SF,Jaden Dugger,0,0,0,0,0,0,0,0,0,1,0,0
 9,JAX,Tanner Koziol,0,0,0,0,0,0,0,2,15,0,0,0
 9,NE,Karon Prunty,0,0,0,0,0,0,0,0,0,0,0,0
 9,TB,Bauer Sharp,0,0,0,0,0,0,0,0,0,0,0,0
@@ -9454,6 +10137,89 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 9,NE,Gabe Jacas,0,0,0,0,0,0,0,0,0,0,0,0
 9,MIA,Seydou Traore,0,0,0,0,0,0,0,0,0,0,0,0
 9,MIN,Brett Thorson,0,0,0,0,0,0,0,0,0,0,0,0
+9,SEA,Nick Kallerup,0,0,0,0,0,0,0,0,0,0,0,0
+9,SEA,Brady Russell,0,0,0,0,0,0,0,0,0,0,0,0
+9,SEA,Montorie Foster Jr,0,0,0,0,0,0,0,0,0,0,0,0
+9,SEA,Irvin Charles,0,0,0,0,0,0,0,0,0,0,0,0
+9,ARI,Harrison Wallace III,0,0,0,0,0,0,0,0,0,0,0,0
+9,ARI,Shawn Bowman,0,0,0,0,0,0,0,0,0,0,0,0
+9,MIN,Max Bredeson,0,0,0,0,0,0,0,0,0,0,0,0
+9,MIN,Gavin Bartholomew,0,0,0,0,0,0,0,0,0,0,0,0
+9,MIN,Tai Felton,0,0,0,0,0,0,0,0,0,0,0,0
+9,MIN,Odell Beckham Jr.,0,0,0,0,0,0,0,0,0,0,0,0
+9,BUF,Trent Sherfield,0,0,0,0,0,0,0,0,0,0,0,0
+9,ATL,Beaux Collins,0,0,0,0,0,0,0,0,0,0,0,0
+9,ATL,Austin Hooper,0,0,0,0,0,0,0,0,0,0,0,0
+9,CIN,Drew Sample,0,0,0,0,0,0,0,0,0,0,0,0
+9,CIN,Colbie Young,0,0,0,0,0,0,0,0,0,0,0,0
+9,CIN,Cam Grandy,0,0,0,0,0,0,0,0,0,0,0,0
+9,CLE,Michael Burton,0,0,0,0,0,0,0,0,0,0,0,0
+9,CLE,Carsen Ryan,0,0,0,0,0,0,0,0,0,0,0,0
+9,IND,Andrew Ogletree,0,0,0,0,0,0,0,0,0,0,0,0
+9,IND,Mo Alie-Cox,0,0,0,0,0,0,0,0,0,0,0,0
+9,DAL,James Mitchell,0,0,0,0,0,0,0,0,0,0,0,0
+9,DAL,Hunter Luepke,0,0,0,0,0,0,0,0,0,0,0,0
+9,CAR,Feleipe Franks,0,0,0,0,0,0,0,0,0,0,0,0
+9,CAR,Ja'Tavion Sanders,0,0,0,0,0,0,0,0,0,0,0,0
+9,MIA,DJ Herman,0,0,0,0,0,0,0,0,0,0,0,0
+9,DET,Brock Wright,0,0,0,0,0,0,0,0,0,0,0,0
+9,NE,Tanner Arkin,0,0,0,0,0,0,0,0,0,0,0,0
+9,NE,Cameron Latu,0,0,0,0,0,0,0,0,0,0,0,0
+9,GB,Mark Redman,0,0,0,0,0,0,0,0,0,0,0,0
+9,GB,Jonnu Smith,0,0,0,0,0,0,0,0,0,0,0,0
+9,GB,Tyrod Taylor,0,0,0,0,0,0,0,0,0,0,0,0
+9,GB,Drake Dabney,0,0,0,0,0,0,0,0,0,0,0,0
+9,HOU,Foster Moreau,0,0,0,0,0,0,0,0,0,0,0,0
+9,HOU,Marlin Klein,0,0,0,0,0,0,0,0,0,0,0,0
+9,BAL,Nick Vannett,0,0,0,0,0,0,0,0,0,0,0,0
+9,BAL,Devontez Walker,0,0,0,0,0,0,0,0,0,0,0,0
+9,JAX,Brian Thomas Jr.,0,0,0,0,0,0,0,0,0,0,0,0
+9,WAS,Ben Sinnott,0,0,0,0,0,0,0,0,0,0,0,0
+9,WAS,John Bates,0,0,0,0,0,0,0,0,0,0,0,0
+9,LA,Davis Allen,0,0,0,0,0,0,0,0,0,0,0,0
+9,LA,CJ Daniels,0,0,0,0,0,0,0,0,0,0,0,0
+9,LA,Max Klare,0,0,0,0,0,0,0,0,0,0,0,0
+9,LV,Connor Heyward,0,0,0,0,0,0,0,0,0,0,0,0
+9,LV,Ian Thomas,0,0,0,0,0,0,0,0,0,0,0,0
+9,LV,Cody White,0,0,0,0,0,0,0,0,0,0,0,0
+9,PHI,Johnny Mundt,0,0,0,0,0,0,0,0,0,0,0,0
+9,NYG,Chris Manhertz,0,0,0,0,0,0,0,0,0,0,0,0
+9,NYG,Patrick Ricard,0,0,0,0,0,0,0,0,0,0,0,0
+9,NYG,Theo Johnson,0,0,0,0,0,0,0,0,0,0,0,0
+9,NYG,Phil Mafah,0,0,0,0,0,0,0,0,0,0,0,0
+9,KC,Jared Wiley,0,0,0,0,0,0,0,0,0,0,0,0
+9,NYJ,Jeremy Ruckert,0,0,0,0,0,0,0,0,0,0,0,0
+9,NYJ,Jelani Woods,0,0,0,0,0,0,0,0,0,0,0,0
+9,ARI,Arizona Cardinals D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+9,ATL,Atlanta Falcons D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+9,BAL,Baltimore Ravens D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+9,BUF,Buffalo Bills D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+9,CAR,Carolina Panthers D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+9,CHI,Chicago Bears D/ST,0,0,0,0,0,0,0,0,0,1,0,0
+9,CIN,Cincinnati Bengals D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+9,CLE,Cleveland Browns D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+9,DAL,Dallas Cowboys D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+9,DEN,Denver Broncos D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+9,DET,Detroit Lions D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+9,GB,Green Bay Packers D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+9,HOU,Houston Texans D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+9,IND,Indianapolis Colts D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+9,JAX,Jacksonville Jaguars D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+9,KC,Kansas City Chiefs D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+9,LA,Los Angeles Rams D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+9,LAC,Los Angeles Chargers D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+9,LV,Las Vegas Raiders D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+9,MIA,Miami Dolphins D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+9,MIN,Minnesota Vikings D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+9,NE,New England Patriots D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+9,NO,New Orleans Saints D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+9,NYG,New York Giants D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+9,NYJ,New York Jets D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+9,PHI,Philadelphia Eagles D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+9,SEA,Seattle Seahawks D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+9,SF,San Francisco 49ers D/ST,0,0,0,0,0,0,0,0,0,1,0,0
+9,TB,Tampa Bay Buccaneers D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+9,WAS,Washington Commanders D/ST,0,0,0,0,0,0,0,0,0,0,0,0
 10,PIT,Aaron Rodgers,143,2,0,29,15,-1,2,0,0,0,0,0
 10,BAL,Calais Campbell,0,0,0,0,0,0,0,0,0,0,0,0
 10,LA,Matthew Stafford,249,3,1,26,18,-2,2,0,0,0,0,0
@@ -10422,7 +11188,7 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 10,MIA,Kyle Louis,0,0,0,0,0,0,0,0,0,0,0,0
 10,MIA,Michael Taaffe,0,0,0,0,0,0,0,0,0,0,0,0
 10,MIA,Kevin Coleman Jr.,0,0,0,0,0,0,0,1,6,0,0,0
-10,MIA,Chris Johnson,0,0,0,0,0,0,0,0,0,0,0,0
+10,MIA,Chris Johnson,0,0,0,0,0,0,0,0,0,1,0,0
 10,KC,Mansoor Delane,0,0,0,0,0,0,0,0,0,0,0,0
 10,LAC,Akheem Mesidor,0,0,0,0,0,0,0,0,0,0,0,0
 10,CLE,KC Concepcion,0,0,0,0,0,6,1,3,21,1,0,0
@@ -10435,6 +11201,86 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 10,NE,Gabe Jacas,0,0,0,0,0,0,0,0,0,0,0,0
 10,MIA,Seydou Traore,0,0,0,0,0,0,0,0,0,0,0,0
 10,MIN,Brett Thorson,0,0,0,0,0,0,0,0,0,0,0,0
+10,NYJ,Omar Cooper Jr.,0,0,0,0,0,0,0,0,0,0,0,0
+10,BUF,Skyler Bell,0,0,0,0,0,0,0,0,0,0,0,0
+10,NO,Oscar Delp,0,0,0,0,0,0,0,0,0,0,0,0
+10,CAR,Xavier Legette,0,0,0,0,0,0,0,0,0,0,0,0
+10,CLE,Carsen Ryan,0,0,0,0,0,0,0,0,0,0,0,0
+10,CLE,Jaleel McLaughlin,0,0,0,0,0,0,0,0,0,0,0,0
+10,HOU,Foster Moreau,0,0,0,0,0,0,0,0,0,0,0,0
+10,HOU,Marlin Klein,0,0,0,0,0,0,0,0,0,0,0,0
+10,TEN,Calvin Ridley,0,0,0,0,0,0,0,0,0,0,0,0
+10,TEN,David Martin-Robinson,0,0,0,0,0,0,0,0,0,0,0,0
+10,TEN,Julius Chestnut,0,0,0,0,0,0,0,0,0,0,0,0
+10,TEN,Kylen Granson,0,0,0,0,0,0,0,0,0,0,0,0
+10,JAX,Ameer Abdullah,0,0,0,0,0,0,0,0,0,0,0,0
+10,ATL,Nick Muse,0,0,0,0,0,0,0,0,0,0,0,0
+10,KC,Jared Wiley,0,0,0,0,0,0,0,0,0,0,0,0
+10,BAL,Matthew Hibner,0,0,0,0,0,0,0,0,0,0,0,0
+10,BAL,Nick Vannett,0,0,0,0,0,0,0,0,0,0,0,0
+10,BAL,Devontez Walker,0,0,0,0,0,0,0,0,0,0,0,0
+10,BAL,Rasheen Ali,0,0,0,0,0,0,0,0,0,0,0,0
+10,LAC,Scott Matlock,0,0,0,0,0,0,0,0,0,0,0,0
+10,LAC,David Njoku,0,0,0,0,0,0,0,0,0,0,0,0
+10,LAC,KeAndre Lambert-Smith,0,0,0,0,0,0,0,0,0,0,0,0
+10,ARI,Elijah Higgins,0,0,0,0,0,0,0,0,0,0,0,0
+10,ARI,Reggie Virgil,0,0,0,0,0,0,0,0,0,0,0,0
+10,ARI,Teagan Quitoriano,0,0,0,0,0,0,0,0,0,0,0,0
+10,ARI,Evan Hull,0,0,0,0,0,0,0,0,0,0,0,0
+10,LA,Max Klare,0,0,0,0,0,0,0,0,0,0,0,0
+10,IND,Pharaoh Brown,0,0,0,0,0,0,0,0,0,0,0,0
+10,IND,DJ Giddens,0,0,0,0,0,0,0,0,0,0,0,0
+10,GB,Jonnu Smith,0,0,0,0,0,0,0,0,0,0,0,0
+10,GB,Drake Dabney,0,0,0,0,0,0,0,0,0,0,0,0
+10,MIN,Devin Culp,0,0,0,0,0,0,0,0,0,0,0,0
+10,DET,Tyler Conklin,0,0,0,0,0,0,0,0,0,0,0,0
+10,NE,Cameron Latu,0,0,0,0,0,0,0,0,0,0,0,0
+10,CIN,Colbie Young,0,0,0,0,0,0,0,0,0,0,0,0
+10,CIN,Mitchell Tinsley,0,0,0,0,0,0,0,0,0,0,0,0
+10,CIN,Cam Grandy,0,0,0,0,0,0,0,0,0,0,0,0
+10,CIN,Joe Flacco,0,0,0,0,0,0,0,0,0,0,0,0
+10,PIT,Riley Nowakowski,0,0,0,0,0,0,0,0,0,0,0,0
+10,LV,Carter Runyon,0,0,0,0,0,0,0,0,0,0,0,0
+10,SEA,Eric Saubert,0,0,0,0,0,0,0,0,0,0,0,0
+10,SEA,Nick Kallerup,0,0,0,0,0,0,0,0,0,0,0,0
+10,SEA,Brady Russell,0,0,0,0,0,0,0,0,0,0,0,0
+10,SEA,Tory Horton,0,0,0,0,0,0,0,0,0,0,0,0
+10,SEA,George Holani,0,0,0,0,0,0,0,0,0,0,0,0
+10,DAL,James Mitchell,0,0,0,0,0,0,0,0,0,0,0,0
+10,SF,Kyle Juszczyk,0,0,0,0,0,0,0,0,0,0,0,0
+10,SF,Demarcus Robinson,0,0,0,0,0,0,0,0,0,0,0,0
+10,SF,Luke Farrell,0,0,0,0,0,0,0,0,0,0,0,0
+10,NYG,Patrick Ricard,0,0,0,0,0,0,0,0,0,0,0,0
+10,NYG,Jalin Hyatt,0,0,0,0,0,0,0,0,0,0,0,0
+10,WAS,Van Jefferson,0,0,0,0,0,0,0,0,0,0,0,0
+10,ARI,Arizona Cardinals D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+10,ATL,Atlanta Falcons D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+10,BAL,Baltimore Ravens D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+10,BUF,Buffalo Bills D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+10,CAR,Carolina Panthers D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+10,CIN,Cincinnati Bengals D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+10,CLE,Cleveland Browns D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+10,DAL,Dallas Cowboys D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+10,DET,Detroit Lions D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+10,GB,Green Bay Packers D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+10,HOU,Houston Texans D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+10,IND,Indianapolis Colts D/ST,0,0,0,0,0,0,0,0,0,1,0,0
+10,JAX,Jacksonville Jaguars D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+10,KC,Kansas City Chiefs D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+10,LA,Los Angeles Rams D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+10,LAC,Los Angeles Chargers D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+10,LV,Las Vegas Raiders D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+10,MIA,Miami Dolphins D/ST,0,0,0,0,0,0,0,0,0,1,0,0
+10,MIN,Minnesota Vikings D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+10,NE,New England Patriots D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+10,NO,New Orleans Saints D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+10,NYG,New York Giants D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+10,NYJ,New York Jets D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+10,PIT,Pittsburgh Steelers D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+10,SEA,Seattle Seahawks D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+10,SF,San Francisco 49ers D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+10,TEN,Tennessee Titans D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+10,WAS,Washington Commanders D/ST,0,0,0,0,0,0,0,0,0,0,0,0
 11,PIT,Aaron Rodgers,227,1,0,44,30,29,5,0,0,0,0,0
 11,BAL,Calais Campbell,0,0,0,0,0,0,0,0,0,0,0,0
 11,ARI,Josh Johnson,155,1,0,31,18,5,2,0,0,0,0,0
@@ -10816,7 +11662,7 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 11,TB,Ko Kieft,0,0,0,0,0,0,0,0,0,0,0,0
 11,JAX,Montaric Brown,0,0,0,0,0,0,0,0,0,0,0,0
 11,LAC,Deane Leonard,0,0,0,0,0,0,0,0,0,0,0,0
-11,DEN,Ja'Quan McMillian,0,0,0,0,0,0,0,0,0,0,0,0
+11,DEN,Ja'Quan McMillian,0,0,0,0,0,0,0,0,0,1,0,0
 11,DAL,Jashaun Corbin,0,0,0,0,0,32,5,1,5,0,0,0
 11,BUF,Alec Anderson,0,0,0,0,0,0,0,0,0,0,0,0
 11,HOU,Jake Hansen,0,0,0,0,0,0,0,0,0,0,0,0
@@ -10891,7 +11737,7 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 11,BUF,O'Cyrus Torrence,0,0,0,0,0,0,0,0,0,0,0,0
 11,CIN,DJ Turner II,0,0,0,0,0,0,0,0,0,0,0,0
 11,DEN,Riley Moss,0,0,0,0,0,0,0,0,0,0,0,0
-11,SF,Ji'Ayir Brown,0,0,0,0,0,0,0,0,0,0,0,0
+11,SF,Ji'Ayir Brown,0,0,0,0,0,0,0,0,0,1,0,0
 11,DAL,DeMarvion Overshown,0,0,0,0,0,0,0,0,0,0,0,0
 11,PIT,Darnell Washington,0,0,0,0,0,0,0,3,22,0,0,0
 11,CIN,Jordan Battle,0,0,0,0,0,0,0,0,0,0,0,0
@@ -11327,6 +12173,76 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 11,LV,Fernando Mendoza,267,3,1,37,18,22,4,0,0,0,0,0
 11,LV,Jermod McCoy,0,0,0,0,0,0,0,0,0,0,0,0
 11,MIN,Brett Thorson,0,0,0,0,0,0,0,0,0,0,0,0
+11,KC,Ben VanSumeren,0,0,0,0,0,0,0,0,0,0,0,0
+11,ARI,Reggie Virgil,0,0,0,0,0,0,0,0,0,0,0,0
+11,ARI,Teagan Quitoriano,0,0,0,0,0,0,0,0,0,0,0,0
+11,ARI,Evan Hull,0,0,0,0,0,0,0,0,0,0,0,0
+11,CAR,Xavier Legette,0,0,0,0,0,0,0,0,0,0,0,0
+11,BAL,Ja'Kobi Lane,0,0,0,0,0,0,0,0,0,0,0,0
+11,BAL,Nick Vannett,0,0,0,0,0,0,0,0,0,0,0,0
+11,BAL,Rasheen Ali,0,0,0,0,0,0,0,0,0,0,0,0
+11,WAS,Ben Sinnott,0,0,0,0,0,0,0,0,0,0,0,0
+11,CIN,Mitchell Tinsley,0,0,0,0,0,0,0,0,0,0,0,0
+11,HOU,Cade Stover,0,0,0,0,0,0,0,0,0,0,0,0
+11,IND,Pharaoh Brown,0,0,0,0,0,0,0,0,0,0,0,0
+11,IND,Nick Westbrook-Ikhine,0,0,0,0,0,0,0,0,0,0,0,0
+11,NYG,Patrick Ricard,0,0,0,0,0,0,0,0,0,0,0,0
+11,NYG,Phil Mafah,0,0,0,0,0,0,0,0,0,0,0,0
+11,JAX,Nate Boerkircher,0,0,0,0,0,0,0,0,0,0,0,0
+11,JAX,Quintin Morris,0,0,0,0,0,0,0,0,0,0,0,0
+11,JAX,Tanner Koziol,0,0,0,0,0,0,0,0,0,0,0,0
+11,LV,Dareke Young,0,0,0,0,0,0,0,0,0,0,0,0
+11,BUF,Jackson Hawes,0,0,0,0,0,0,0,0,0,0,0,0
+11,MIA,Will Kacmarek,0,0,0,0,0,0,0,0,0,0,0,0
+11,MIA,Seydou Traore,0,0,0,0,0,0,0,0,0,0,0,0
+11,MIN,Ben Yurosek,0,0,0,0,0,0,0,0,0,0,0,0
+11,MIN,Max Bredeson,0,0,0,0,0,0,0,0,0,0,0,0
+11,CHI,Stephen Carlson,0,0,0,0,0,0,0,0,0,0,0,0
+11,CHI,Roschon Johnson,0,0,0,0,0,0,0,0,0,0,0,0
+11,LAC,Oronde Gadsden II,0,0,0,0,0,0,0,0,0,0,0,0
+11,LAC,Scott Matlock,0,0,0,0,0,0,0,0,0,0,0,0
+11,LAC,Theo Wease Jr.,0,0,0,0,0,0,0,0,0,0,0,0
+11,NYJ,Jeremy Ruckert,0,0,0,0,0,0,0,0,0,0,0,0
+11,NYJ,Malik McClain,0,0,0,0,0,0,0,0,0,0,0,0
+11,PHI,Elijah Moore,0,0,0,0,0,0,0,0,0,0,0,0
+11,PHI,Johnny Mundt,0,0,0,0,0,0,0,0,0,0,0,0
+11,PHI,Zach Ertz,0,0,0,0,0,0,0,0,0,0,0,0
+11,PHI,Eli Stowers,0,0,0,0,0,0,0,0,0,0,0,0
+11,PHI,Grant Calcaterra,0,0,0,0,0,0,0,0,0,0,0,0
+11,PIT,Travis Homer,0,0,0,0,0,0,0,0,0,0,0,0
+11,PIT,Robert Tonyan,0,0,0,0,0,0,0,0,0,0,0,0
+11,DET,Skyler Gill-Howard,0,0,0,0,0,0,0,0,0,0,0,0
+11,DET,Tay Martin,0,0,0,0,0,0,0,0,0,0,0,0
+11,TB,Sean Tucker,0,0,0,0,0,0,0,0,0,0,0,0
+11,DAL,Camden Brown,0,0,0,0,0,0,0,0,0,0,0,0
+11,TEN,David Martin-Robinson,0,0,0,0,0,0,0,0,0,0,0,0
+11,TEN,Kylen Granson,0,0,0,0,0,0,0,0,0,0,0,0
+11,ARI,Arizona Cardinals D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+11,BAL,Baltimore Ravens D/ST,0,0,0,0,0,0,0,0,0,1,0,0
+11,BUF,Buffalo Bills D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+11,CAR,Carolina Panthers D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+11,CHI,Chicago Bears D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+11,CIN,Cincinnati Bengals D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+11,DAL,Dallas Cowboys D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+11,DEN,Denver Broncos D/ST,0,0,0,0,0,0,0,0,0,1,0,0
+11,DET,Detroit Lions D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+11,HOU,Houston Texans D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+11,IND,Indianapolis Colts D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+11,JAX,Jacksonville Jaguars D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+11,KC,Kansas City Chiefs D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+11,LAC,Los Angeles Chargers D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+11,LV,Las Vegas Raiders D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+11,MIA,Miami Dolphins D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+11,MIN,Minnesota Vikings D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+11,NO,New Orleans Saints D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+11,NYG,New York Giants D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+11,NYJ,New York Jets D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+11,PHI,Philadelphia Eagles D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+11,PIT,Pittsburgh Steelers D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+11,SF,San Francisco 49ers D/ST,0,0,0,0,0,0,0,0,0,1,0,0
+11,TB,Tampa Bay Buccaneers D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+11,TEN,Tennessee Titans D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+11,WAS,Washington Commanders D/ST,0,0,0,0,0,0,0,0,0,0,0,0
 12,CAR,J.J. Jansen,0,0,0,0,0,0,0,0,0,0,0,0
 12,BAL,Calais Campbell,0,0,0,0,0,0,0,0,0,0,0,0
 12,ARI,Josh Johnson,66,1,3,16,7,2,2,0,0,0,0,0
@@ -11386,7 +12302,7 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 12,TB,Riley Dixon,0,0,0,0,0,0,0,0,0,0,0,0
 12,IND,Laquon Treadwell,0,0,0,0,0,0,0,1,12,0,0,0
 12,BAL,Ronnie Stanley,0,0,0,0,0,0,0,0,0,0,0,0
-12,PIT,Jalen Ramsey,0,0,0,0,0,0,0,0,0,0,0,0
+12,PIT,Jalen Ramsey,0,0,0,0,0,0,0,0,0,1,0,0
 12,DAL,Dak Prescott,291,2,1,28,19,19,2,0,0,1,0,0
 12,WAS,Lucas Patrick,0,0,0,0,0,0,0,0,0,0,0,0
 12,NE,Hunter Henry,0,0,0,0,0,0,0,5,38,0,0,0
@@ -12432,6 +13348,99 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 12,NE,Gabe Jacas,0,0,0,0,0,0,0,0,0,0,0,0
 12,MIA,Seydou Traore,0,0,0,0,0,0,0,0,0,0,0,0
 12,MIN,Brett Thorson,0,0,0,0,0,0,0,0,0,0,0,0
+12,MIN,Gavin Bartholomew,0,0,0,0,0,0,0,0,0,0,0,0
+12,MIN,Jeshaun Jones,0,0,0,0,0,0,0,0,0,0,0,0
+12,ATL,Austin Hooper,0,0,0,0,0,0,0,0,0,0,0,0
+12,ATL,Chris Blair,0,0,0,0,0,0,0,0,0,0,0,0
+12,ATL,Nick Muse,0,0,0,0,0,0,0,0,0,0,0,0
+12,ATL,Khalil Herbert,0,0,0,0,0,0,0,0,0,0,0,0
+12,HOU,Foster Moreau,0,0,0,0,0,0,0,0,0,0,0,0
+12,BAL,Ja'Kobi Lane,0,0,0,0,0,0,0,0,0,0,0,0
+12,BAL,Josh Cuevas,0,0,0,0,0,0,0,0,0,0,0,0
+12,BAL,Nick Vannett,0,0,0,0,0,0,0,0,0,0,0,0
+12,TB,Kameron Johnson,0,0,0,0,0,0,0,0,0,0,0,0
+12,TB,Payne Durham,0,0,0,0,0,0,0,0,0,0,0,0
+12,TB,Ko Kieft,0,0,0,0,0,0,0,0,0,0,0,0
+12,CAR,Feleipe Franks,0,0,0,0,0,0,0,0,0,0,0,0
+12,CAR,Ja'Tavion Sanders,0,0,0,0,0,0,0,0,0,0,0,0
+12,PIT,Darnell Washington,0,0,0,0,0,0,0,0,0,0,0,0
+12,PIT,Robert Tonyan,0,0,0,0,0,0,0,0,0,0,0,0
+12,PIT,Travis Homer,0,0,0,0,0,0,0,0,0,0,0,0
+12,LA,Max Klare,0,0,0,0,0,0,0,0,0,0,0,0
+12,LA,CJ Daniels,0,0,0,0,0,0,0,0,0,0,0,0
+12,LA,Tutu Atwell,0,0,0,0,0,0,0,0,0,0,0,0
+12,LA,Brennan Presley,0,0,0,0,0,0,0,0,0,0,0,0
+12,GB,Mark Redman,0,0,0,0,0,0,0,0,0,0,0,0
+12,GB,Jonnu Smith,0,0,0,0,0,0,0,0,0,0,0,0
+12,BUF,Jackson Hawes,0,0,0,0,0,0,0,0,0,0,0,0
+12,BUF,Keleki Latu,0,0,0,0,0,0,0,0,0,0,0,0
+12,CLE,Carsen Ryan,0,0,0,0,0,0,0,0,0,0,0,0
+12,LV,Jalen Nailor,0,0,0,0,0,0,0,0,0,0,0,0
+12,LV,Ian Thomas,0,0,0,0,0,0,0,0,0,0,0,0
+12,LV,Carter Runyon,0,0,0,0,0,0,0,0,0,0,0,0
+12,LAC,Scott Matlock,0,0,0,0,0,0,0,0,0,0,0,0
+12,NE,Efton Chism III,0,0,0,0,0,0,0,0,0,0,0,0
+12,NE,Reggie Gilliam,0,0,0,0,0,0,0,0,0,0,0,0
+12,NE,Cameron Latu,0,0,0,0,0,0,0,0,0,0,0,0
+12,CIN,Mitchell Tinsley,0,0,0,0,0,0,0,0,0,0,0,0
+12,CIN,Cam Grandy,0,0,0,0,0,0,0,0,0,0,0,0
+12,NO,Bryce Lance,0,0,0,0,0,0,0,0,0,0,0,0
+12,NO,Treyton Welch,0,0,0,0,0,0,0,0,0,0,0,0
+12,IND,Pharaoh Brown,0,0,0,0,0,0,0,0,0,0,0,0
+12,NYG,Chris Manhertz,0,0,0,0,0,0,0,0,0,0,0,0
+12,NYJ,Jeremy Ruckert,0,0,0,0,0,0,0,0,0,0,0,0
+12,NYJ,Kene Nwangwu,0,0,0,0,0,0,0,0,0,0,0,0
+12,DAL,Ryan Flournoy,0,0,0,0,0,0,0,0,0,0,0,0
+12,DAL,Luke Schoonmaker,0,0,0,0,0,0,0,0,0,0,0,0
+12,DAL,James Mitchell,0,0,0,0,0,0,0,0,0,0,0,0
+12,PHI,Eli Stowers,0,0,0,0,0,0,0,0,0,0,0,0
+12,PHI,Johnny Mundt,0,0,0,0,0,0,0,0,0,0,0,0
+12,PHI,Jaydon Blue,0,0,0,0,0,0,0,0,0,0,0,0
+12,SF,Kyle Juszczyk,0,0,0,0,0,0,0,0,0,0,0,0
+12,SF,Demarcus Robinson,0,0,0,0,0,0,0,0,0,0,0,0
+12,SEA,Nick Kallerup,0,0,0,0,0,0,0,0,0,0,0,0
+12,SEA,Tory Horton,0,0,0,0,0,0,0,0,0,0,0,0
+12,SEA,Brady Russell,0,0,0,0,0,0,0,0,0,0,0,0
+12,SEA,Velus Jones Jr.,0,0,0,0,0,0,0,0,0,0,0,0
+12,TEN,David Martin-Robinson,0,0,0,0,0,0,0,0,0,0,0,0
+12,TEN,Kylen Granson,0,0,0,0,0,0,0,0,0,0,0,0
+12,ARI,Teagan Quitoriano,0,0,0,0,0,0,0,0,0,0,0,0
+12,ARI,Reggie Virgil,0,0,0,0,0,0,0,0,0,0,0,0
+12,WAS,Ben Sinnott,0,0,0,0,0,0,0,0,0,0,0,0
+12,WAS,John Bates,0,0,0,0,0,0,0,0,0,0,0,0
+12,WAS,Van Jefferson,0,0,0,0,0,0,0,0,0,0,0,0
+12,ARI,Arizona Cardinals D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+12,ATL,Atlanta Falcons D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+12,BAL,Baltimore Ravens D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+12,BUF,Buffalo Bills D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+12,CAR,Carolina Panthers D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+12,CHI,Chicago Bears D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+12,CIN,Cincinnati Bengals D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+12,CLE,Cleveland Browns D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+12,DAL,Dallas Cowboys D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+12,DEN,Denver Broncos D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+12,DET,Detroit Lions D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+12,GB,Green Bay Packers D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+12,HOU,Houston Texans D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+12,IND,Indianapolis Colts D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+12,JAX,Jacksonville Jaguars D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+12,KC,Kansas City Chiefs D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+12,LA,Los Angeles Rams D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+12,LAC,Los Angeles Chargers D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+12,LV,Las Vegas Raiders D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+12,MIA,Miami Dolphins D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+12,MIN,Minnesota Vikings D/ST,0,0,0,0,0,0,0,0,0,1,0,0
+12,NE,New England Patriots D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+12,NO,New Orleans Saints D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+12,NYG,New York Giants D/ST,0,0,0,0,0,0,0,0,0,1,0,0
+12,NYJ,New York Jets D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+12,PHI,Philadelphia Eagles D/ST,0,0,0,0,0,0,0,0,0,1,0,0
+12,PIT,Pittsburgh Steelers D/ST,0,0,0,0,0,0,0,0,0,2,0,0
+12,SEA,Seattle Seahawks D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+12,SF,San Francisco 49ers D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+12,TB,Tampa Bay Buccaneers D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+12,TEN,Tennessee Titans D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+12,WAS,Washington Commanders D/ST,0,0,0,0,0,0,0,0,0,1,0,0
 13,CIN,Joe Flacco,23,0,0,1,1,0,0,0,0,0,0,0
 13,ARI,Josh Johnson,6,0,0,1,1,0,0,0,0,0,0,0
 13,LA,Matthew Stafford,126,1,0,22,14,12,3,0,0,0,0,0
@@ -12879,7 +13888,7 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 13,KC,Kenneth Walker III,0,0,0,0,0,60,20,3,40,1,0,0
 13,PIT,Jaquan Brisker,0,0,0,0,0,0,0,0,0,0,0,0
 13,LA,Xavier Smith,0,0,0,0,0,3,1,0,0,0,0,0
-13,PHI,Jalen Carter,0,0,0,0,0,0,0,0,0,0,0,0
+13,PHI,Jalen Carter,0,0,0,0,0,0,0,0,0,1,0,0
 13,NO,Colby Wooden,0,0,0,0,0,0,0,0,0,0,0,0
 13,CHI,Noah Sewell,0,0,0,0,0,0,0,0,0,0,0,0
 13,ARI,Evan Hull,0,0,0,0,0,14,4,0,0,0,0,0
@@ -13372,6 +14381,82 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 13,ARI,Riley Wilson III,0,0,0,0,0,0,0,0,0,0,0,0
 13,NE,Gabe Jacas,0,0,0,0,0,0,0,0,0,0,0,0
 13,MIN,Brett Thorson,0,0,0,0,0,0,0,0,0,0,0,0
+13,NE,Reggie Gilliam,0,0,0,0,0,0,0,0,0,0,0,0
+13,NE,Efton Chism III,0,0,0,0,0,0,0,0,0,0,0,0
+13,MIN,Ben Yurosek,0,0,0,0,0,0,0,0,0,0,0,0
+13,MIN,Max Bredeson,0,0,0,0,0,0,0,0,0,0,0,0
+13,MIN,Jeshaun Jones,0,0,0,0,0,0,0,0,0,0,0,0
+13,CAR,Feleipe Franks,0,0,0,0,0,0,0,0,0,0,0,0
+13,CLE,Dillon Bell,0,0,0,0,0,0,0,0,0,0,0,0
+13,CIN,Cam Grandy,0,0,0,0,0,0,0,0,0,0,0,0
+13,SEA,Eric Saubert,0,0,0,0,0,0,0,0,0,0,0,0
+13,SEA,Tory Horton,0,0,0,0,0,0,0,0,0,0,0,0
+13,SEA,Irvin Charles,0,0,0,0,0,0,0,0,0,0,0,0
+13,DAL,Marquez Valdes-Scantling,0,0,0,0,0,0,0,0,0,0,0,0
+13,DAL,James Mitchell,0,0,0,0,0,0,0,0,0,0,0,0
+13,ATL,Nick Muse,0,0,0,0,0,0,0,0,0,0,0,0
+13,NO,Oscar Delp,0,0,0,0,0,0,0,0,0,0,0,0
+13,NO,CJ Donaldson,0,0,0,0,0,0,0,0,0,0,0,0
+13,GB,Mark Redman,0,0,0,0,0,0,0,0,0,0,0,0
+13,GB,Jonnu Smith,0,0,0,0,0,0,0,0,0,0,0,0
+13,PIT,Riley Nowakowski,0,0,0,0,0,0,0,0,0,0,0,0
+13,PIT,Travis Homer,0,0,0,0,0,0,0,0,0,0,0,0
+13,HOU,Emari Demercado,0,0,0,0,0,0,0,0,0,0,0,0
+13,HOU,Brevin Jordan,0,0,0,0,0,0,0,0,0,0,0,0
+13,CHI,Salvon Ahmed,0,0,0,0,0,0,0,0,0,0,0,0
+13,CHI,Jahdae Walker,0,0,0,0,0,0,0,0,0,0,0,0
+13,CHI,Scott Daly,0,0,0,0,0,0,0,0,0,0,0,0
+13,JAX,LeQuint Allen Jr.,0,0,0,0,0,0,0,0,0,0,0,0
+13,JAX,Quintin Morris,0,0,0,0,0,0,0,0,0,0,0,0
+13,LA,Jack Stoll,0,0,0,0,0,0,0,0,0,0,0,0
+13,LA,Ronnie Rivers,0,0,0,0,0,0,0,0,0,0,0,0
+13,KC,John FitzPatrick,0,0,0,0,0,0,0,0,0,0,0,0
+13,KC,Jaydn Ott,0,0,0,0,0,0,0,0,0,0,0,0
+13,TB,Payne Durham,0,0,0,0,0,0,0,0,0,0,0,0
+13,TB,Ko Kieft,0,0,0,0,0,0,0,0,0,0,0,0
+13,LAC,Scott Matlock,0,0,0,0,0,0,0,0,0,0,0,0
+13,LAC,Theo Wease Jr.,0,0,0,0,0,0,0,0,0,0,0,0
+13,DEN,Courtland Sutton,0,0,0,0,0,0,0,0,0,0,0,0
+13,MIA,Seydou Traore,0,0,0,0,0,0,0,0,0,0,0,0
+13,ARI,Phillip Dorsett,0,0,0,0,0,0,0,0,0,0,0,0
+13,ARI,Teagan Quitoriano,0,0,0,0,0,0,0,0,0,0,0,0
+13,PHI,Johnny Mundt,0,0,0,0,0,0,0,0,0,0,0,0
+13,PHI,Zach Ertz,0,0,0,0,0,0,0,0,0,0,0,0
+13,PHI,Elijah Moore,0,0,0,0,0,0,0,0,0,0,0,0
+13,NYG,Thomas Fidone II,0,0,0,0,0,0,0,0,0,0,0,0
+13,NYG,Jalin Hyatt,0,0,0,0,0,0,0,0,0,0,0,0
+13,SF,Demarcus Robinson,0,0,0,0,0,0,0,0,0,0,0,0
+13,TEN,Calvin Ridley,0,0,0,0,0,0,0,0,0,0,0,0
+13,TEN,David Martin-Robinson,0,0,0,0,0,0,0,0,0,0,0,0
+13,TEN,Kylen Granson,0,0,0,0,0,0,0,0,0,0,0,0
+13,ARI,Arizona Cardinals D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+13,ATL,Atlanta Falcons D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+13,BUF,Buffalo Bills D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+13,CAR,Carolina Panthers D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+13,CHI,Chicago Bears D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+13,CIN,Cincinnati Bengals D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+13,CLE,Cleveland Browns D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+13,DAL,Dallas Cowboys D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+13,DEN,Denver Broncos D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+13,DET,Detroit Lions D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+13,GB,Green Bay Packers D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+13,HOU,Houston Texans D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+13,JAX,Jacksonville Jaguars D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+13,KC,Kansas City Chiefs D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+13,LA,Los Angeles Rams D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+13,LAC,Los Angeles Chargers D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+13,MIA,Miami Dolphins D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+13,MIN,Minnesota Vikings D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+13,NE,New England Patriots D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+13,NO,New Orleans Saints D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+13,NYG,New York Giants D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+13,PHI,Philadelphia Eagles D/ST,0,0,0,0,0,0,0,0,0,1,0,0
+13,PIT,Pittsburgh Steelers D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+13,SEA,Seattle Seahawks D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+13,SF,San Francisco 49ers D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+13,TB,Tampa Bay Buccaneers D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+13,TEN,Tennessee Titans D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+13,WAS,Washington Commanders D/ST,0,0,0,0,0,0,0,0,0,0,0,0
 14,BAL,Calais Campbell,0,0,0,0,0,0,0,0,0,0,0,0
 14,LA,Matthew Stafford,236,0,2,34,20,-4,1,0,0,0,0,0
 14,TEN,Thomas Morstead,0,0,0,0,0,0,0,0,0,0,0,0
@@ -14404,6 +15489,77 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 14,LV,Jermod McCoy,0,0,0,0,0,0,0,0,0,0,0,0
 14,NE,Gabe Jacas,0,0,0,0,0,0,0,0,0,0,0,0
 14,MIN,Brett Thorson,0,0,0,0,0,0,0,0,0,0,0,0
+14,CLE,Hassan Haskins,0,0,0,0,0,0,0,0,0,0,0,0
+14,ATL,Chris Blair,0,0,0,0,0,0,0,0,0,0,0,0
+14,ATL,Olamide Zaccheaus,0,0,0,0,0,0,0,0,0,0,0,0
+14,ATL,Nick Muse,0,0,0,0,0,0,0,0,0,0,0,0
+14,GB,Kaleb Johnson,0,0,0,0,0,0,0,0,0,0,0,0
+14,BUF,Jackson Hawes,0,0,0,0,0,0,0,0,0,0,0,0
+14,MIA,Justin Joly,0,0,0,0,0,0,0,0,0,0,0,0
+14,CHI,Qadir Ismail,0,0,0,0,0,0,0,0,0,0,0,0
+14,CHI,Zavion Thomas,0,0,0,0,0,0,0,0,0,0,0,0
+14,CHI,Jahdae Walker,0,0,0,0,0,0,0,0,0,0,0,0
+14,CHI,Roschon Johnson,0,0,0,0,0,0,0,0,0,0,0,0
+14,NYJ,Malik McClain,0,0,0,0,0,0,0,0,0,0,0,0
+14,WAS,Ben Sinnott,0,0,0,0,0,0,0,0,0,0,0,0
+14,WAS,Jaden Bradley,0,0,0,0,0,0,0,0,0,0,0,0
+14,WAS,Dyami Brown,0,0,0,0,0,0,0,0,0,0,0,0
+14,HOU,Foster Moreau,0,0,0,0,0,0,0,0,0,0,0,0
+14,HOU,Emari Demercado,0,0,0,0,0,0,0,0,0,0,0,0
+14,PHI,Cole Payton,0,0,0,0,0,0,0,0,0,0,0,0
+14,IND,Harrison Bryant,0,0,0,0,0,0,0,0,0,0,0,0
+14,CIN,Drew Sample,0,0,0,0,0,0,0,0,0,0,0,0
+14,CIN,Andrei Iosivas,0,0,0,0,0,0,0,0,0,0,0,0
+14,CIN,Cam Grandy,0,0,0,0,0,0,0,0,0,0,0,0
+14,KC,John FitzPatrick,0,0,0,0,0,0,0,0,0,0,0,0
+14,LAC,Luke Grimm,0,0,0,0,0,0,0,0,0,0,0,0
+14,SF,Luke Farrell,0,0,0,0,0,0,0,0,0,0,0,0
+14,NE,Eli Raridon,0,0,0,0,0,0,0,0,0,0,0,0
+14,MIN,Max Bredeson,0,0,0,0,0,0,0,0,0,0,0,0
+14,MIN,Gavin Bartholomew,0,0,0,0,0,0,0,0,0,0,0,0
+14,MIN,Jeshaun Jones,0,0,0,0,0,0,0,0,0,0,0,0
+14,CAR,John Metchie III,0,0,0,0,0,0,0,0,0,0,0,0
+14,NO,Cedric Tillman,0,0,0,0,0,0,0,0,0,0,0,0
+14,NYG,Chris Manhertz,0,0,0,0,0,0,0,0,0,0,0,0
+14,NYG,Jalin Hyatt,0,0,0,0,0,0,0,0,0,0,0,0
+14,JAX,Quintin Morris,0,0,0,0,0,0,0,0,0,0,0,0
+14,JAX,Tanner Koziol,0,0,0,0,0,0,0,0,0,0,0,0
+14,PIT,Robert Tonyan,0,0,0,0,0,0,0,0,0,0,0,0
+14,PIT,Travis Homer,0,0,0,0,0,0,0,0,0,0,0,0
+14,BAL,Nick Vannett,0,0,0,0,0,0,0,0,0,0,0,0
+14,TB,Ko Kieft,0,0,0,0,0,0,0,0,0,0,0,0
+14,DET,Brock Wright,0,0,0,0,0,0,0,0,0,0,0,0
+14,DET,Tyler Conklin,0,0,0,0,0,0,0,0,0,0,0,0
+14,ATL,Atlanta Falcons D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+14,BAL,Baltimore Ravens D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+14,BUF,Buffalo Bills D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+14,CAR,Carolina Panthers D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+14,CHI,Chicago Bears D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+14,CIN,Cincinnati Bengals D/ST,0,0,0,0,0,0,0,0,0,1,0,0
+14,CLE,Cleveland Browns D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+14,DEN,Denver Broncos D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+14,DET,Detroit Lions D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+14,GB,Green Bay Packers D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+14,HOU,Houston Texans D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+14,IND,Indianapolis Colts D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+14,JAX,Jacksonville Jaguars D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+14,KC,Kansas City Chiefs D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+14,LA,Los Angeles Rams D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+14,LAC,Los Angeles Chargers D/ST,0,0,0,0,0,0,0,0,0,1,0,0
+14,LV,Las Vegas Raiders D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+14,MIA,Miami Dolphins D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+14,MIN,Minnesota Vikings D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+14,NE,New England Patriots D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+14,NO,New Orleans Saints D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+14,NYG,New York Giants D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+14,NYJ,New York Jets D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+14,PHI,Philadelphia Eagles D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+14,PIT,Pittsburgh Steelers D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+14,SEA,Seattle Seahawks D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+14,SF,San Francisco 49ers D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+14,TB,Tampa Bay Buccaneers D/ST,0,0,0,0,0,0,0,0,0,1,0,0
+14,TEN,Tennessee Titans D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+14,WAS,Washington Commanders D/ST,0,0,0,0,0,0,0,0,0,0,0,0
 15,CIN,Joe Flacco,12,0,0,3,1,0,1,0,0,0,0,0
 15,BAL,Calais Campbell,0,0,0,0,0,0,0,0,0,0,0,0
 15,LA,Matthew Stafford,180,2,0,28,24,-2,2,0,0,0,0,0
@@ -14539,7 +15695,7 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 15,LV,Taron Johnson,0,0,0,0,0,0,0,0,0,0,0,0
 15,ARI,Josh Sweat,0,0,0,0,0,0,0,0,0,0,0,0
 15,HOU,Dalton Schultz,0,0,0,0,0,0,0,5,36,0,0,0
-15,DET,D.J. Reed,0,0,0,0,0,0,0,0,0,0,0,0
+15,DET,D.J. Reed,0,0,0,0,0,0,0,0,0,1,0,0
 15,SF,Siran Neal,0,0,0,0,0,0,0,0,0,0,0,0
 15,WAS,Tim Settle,0,0,0,0,0,0,0,0,0,0,0,0
 15,JAX,Foyesade Oluokun,0,0,0,0,0,0,0,0,0,0,0,0
@@ -15503,3 +16659,92 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 15,LV,Jermod McCoy,0,0,0,0,0,0,0,0,0,0,0,0
 15,NE,Gabe Jacas,0,0,0,0,0,0,0,0,0,0,0,0
 15,MIN,Brett Thorson,0,0,0,0,0,0,0,0,0,0,0,0
+15,WAS,Colson Yankoff,0,0,0,0,0,0,0,0,0,0,0,0
+15,PIT,Riley Nowakowski,0,0,0,0,0,0,0,0,0,0,0,0
+15,BAL,Elijah Sarratt,0,0,0,0,0,0,0,0,0,0,0,0
+15,BAL,Nick Vannett,0,0,0,0,0,0,0,0,0,0,0,0
+15,BAL,Rasheen Ali,0,0,0,0,0,0,0,0,0,0,0,0
+15,CHI,Qadir Ismail,0,0,0,0,0,0,0,0,0,0,0,0
+15,CAR,Ja'Tavion Sanders,0,0,0,0,0,0,0,0,0,0,0,0
+15,CIN,Cam Grandy,0,0,0,0,0,0,0,0,0,0,0,0
+15,NYG,Patrick Ricard,0,0,0,0,0,0,0,0,0,0,0,0
+15,NYG,Chris Manhertz,0,0,0,0,0,0,0,0,0,0,0,0
+15,NYG,Theo Johnson,0,0,0,0,0,0,0,0,0,0,0,0
+15,NYG,Thomas Fidone II,0,0,0,0,0,0,0,0,0,0,0,0
+15,CLE,Carsen Ryan,0,0,0,0,0,0,0,0,0,0,0,0
+15,CLE,Dillon Bell,0,0,0,0,0,0,0,0,0,0,0,0
+15,CLE,Hassan Haskins,0,0,0,0,0,0,0,0,0,0,0,0
+15,LA,Jack Stoll,0,0,0,0,0,0,0,0,0,0,0,0
+15,DAL,Luke Schoonmaker,0,0,0,0,0,0,0,0,0,0,0,0
+15,DAL,James Mitchell,0,0,0,0,0,0,0,0,0,0,0,0
+15,DAL,Jonathan Mingo,0,0,0,0,0,0,0,0,0,0,0,0
+15,LV,Jalen Nailor,0,0,0,0,0,0,0,0,0,0,0,0
+15,LV,Ian Thomas,0,0,0,0,0,0,0,0,0,0,0,0
+15,LV,Malik Benson,0,0,0,0,0,0,0,0,0,0,0,0
+15,DEN,Nate Adkins,0,0,0,0,0,0,0,0,0,0,0,0
+15,MIN,Max Bredeson,0,0,0,0,0,0,0,0,0,0,0,0
+15,MIN,Devin Culp,0,0,0,0,0,0,0,0,0,0,0,0
+15,DET,Brock Wright,0,0,0,0,0,0,0,0,0,0,0,0
+15,TEN,Nicholas Singleton,0,0,0,0,0,0,0,0,0,0,0,0
+15,TEN,David Martin-Robinson,0,0,0,0,0,0,0,0,0,0,0,0
+15,TEN,Kylen Granson,0,0,0,0,0,0,0,0,0,0,0,0
+15,IND,Harrison Bryant,0,0,0,0,0,0,0,0,0,0,0,0
+15,IND,Quez Watkins,0,0,0,0,0,0,0,0,0,0,0,0
+15,IND,Sean McKeon,0,0,0,0,0,0,0,0,0,0,0,0
+15,HOU,Foster Moreau,0,0,0,0,0,0,0,0,0,0,0,0
+15,HOU,Emari Demercado,0,0,0,0,0,0,0,0,0,0,0,0
+15,JAX,Tanner Koziol,0,0,0,0,0,0,0,0,0,0,0,0
+15,JAX,LeQuint Allen Jr.,0,0,0,0,0,0,0,0,0,0,0,0
+15,JAX,Ameer Abdullah,0,0,0,0,0,0,0,0,0,0,0,0
+15,GB,Mark Redman,0,0,0,0,0,0,0,0,0,0,0,0
+15,GB,Drake Dabney,0,0,0,0,0,0,0,0,0,0,0,0
+15,GB,J. Michael Sturdivant,0,0,0,0,0,0,0,0,0,0,0,0
+15,MIA,Will Kacmarek,0,0,0,0,0,0,0,0,0,0,0,0
+15,MIA,DJ Herman,0,0,0,0,0,0,0,0,0,0,0,0
+15,MIA,Justin Joly,0,0,0,0,0,0,0,0,0,0,0,0
+15,MIA,Jalen Reagor,0,0,0,0,0,0,0,0,0,0,0,0
+15,KC,Jake Briningstool,0,0,0,0,0,0,0,0,0,0,0,0
+15,NE,Efton Chism III,0,0,0,0,0,0,0,0,0,0,0,0
+15,NE,Cameron Latu,0,0,0,0,0,0,0,0,0,0,0,0
+15,TB,Ko Kieft,0,0,0,0,0,0,0,0,0,0,0,0
+15,ARI,Shawn Bowman,0,0,0,0,0,0,0,0,0,0,0,0
+15,NYJ,Malik McClain,0,0,0,0,0,0,0,0,0,0,0,0
+15,PHI,Johnny Mundt,0,0,0,0,0,0,0,0,0,0,0,0
+15,PHI,Grant Calcaterra,0,0,0,0,0,0,0,0,0,0,0,0
+15,PHI,Erik Ezukanma,0,0,0,0,0,0,0,0,0,0,0,0
+15,LAC,Scott Matlock,0,0,0,0,0,0,0,0,0,0,0,0
+15,LAC,Luke Grimm,0,0,0,0,0,0,0,0,0,0,0,0
+15,SF,Luke Farrell,0,0,0,0,0,0,0,0,0,0,0,0
+15,SF,Brayden Willis,0,0,0,0,0,0,0,0,0,0,0,0
+15,ARI,Arizona Cardinals D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+15,ATL,Atlanta Falcons D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+15,BAL,Baltimore Ravens D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+15,BUF,Buffalo Bills D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+15,CAR,Carolina Panthers D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+15,CHI,Chicago Bears D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+15,CIN,Cincinnati Bengals D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+15,CLE,Cleveland Browns D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+15,DAL,Dallas Cowboys D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+15,DEN,Denver Broncos D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+15,DET,Detroit Lions D/ST,0,0,0,0,0,0,0,0,0,1,0,0
+15,GB,Green Bay Packers D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+15,HOU,Houston Texans D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+15,IND,Indianapolis Colts D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+15,JAX,Jacksonville Jaguars D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+15,KC,Kansas City Chiefs D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+15,LA,Los Angeles Rams D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+15,LAC,Los Angeles Chargers D/ST,0,0,0,0,0,0,0,0,0,1,0,0
+15,LV,Las Vegas Raiders D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+15,MIA,Miami Dolphins D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+15,MIN,Minnesota Vikings D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+15,NE,New England Patriots D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+15,NO,New Orleans Saints D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+15,NYG,New York Giants D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+15,NYJ,New York Jets D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+15,PHI,Philadelphia Eagles D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+15,PIT,Pittsburgh Steelers D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+15,SEA,Seattle Seahawks D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+15,SF,San Francisco 49ers D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+15,TB,Tampa Bay Buccaneers D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+15,TEN,Tennessee Titans D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+15,WAS,Washington Commanders D/ST,0,0,0,0,0,0,0,0,0,1,0,0
