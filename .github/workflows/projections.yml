@@ -29,6 +29,7 @@ jobs:
       - run: python pipeline/run.py
       - run: python pipeline/dist.py
       - run: python pipeline/results.py
+        continue-on-error: true   # a late stats file must not hold back the projections; yesterday's results stay up
       - name: Publish
         run: |
           git config user.name "projections-bot"
