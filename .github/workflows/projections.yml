@@ -4,6 +4,10 @@ on:
     - cron: "17 13 * * *"     # every morning
     - cron: "47 15 * * 0"     # Sunday before the early games (injury news)
     - cron: "41 21 * * 4"     # Thursday before kickoff
+    # Backups for the Sunday noon Central games. GitHub started timed runs 3 to 22 hours late in
+    # December 2026, so these are spread from Saturday afternoon to early Sunday (times are UTC).
+    - cron: "23 19,22 * * 6"
+    - cron: "23 1,4,7,10 * * 0"
   workflow_dispatch:
   push:
     paths: ["pipeline/**", ".github/workflows/projections.yml"]
