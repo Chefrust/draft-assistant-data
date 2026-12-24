@@ -144,6 +144,20 @@ def tiers(v, lines=16, top=100):
     return 1 + np.searchsorted(np.sort(np.array(cut)), np.arange(len(v)), 'left')
 
 
+def rough_plays(d, now):
+    """Sacks taken and fumbles (lost or not) a game this season, each pulled toward his position's average by four games.
+    Leagues can take points off for both, and the PPR points only count lost fumbles."""
+    p = pd.read_parquet(f'{pp.DATA}/play_by_play_{season}.parquet', columns=['season_type', 'sack', 'passer_player_id', 'fumbled_1_player_id'])
+    p = p[p.season_type == 'REG']; games = now.groupby('pid').size()
+    out = {}
+    for name, hit in (('sacks', p[p.sack == 1].passer_player_id.value_counts()), ('fumbles', p.fumbled_1_player_id.value_counts())):
+        g = d.pid.map(games).fillna(0); n = np.minimum(d.pid.map(hit).fillna(0), 10 * g)
+        # The average is over quarterbacks who play, so a backup with no games gets a normal starter's rate.
+        used = g >= 4; usual = d.position.map((n[used].groupby(d.position[used]).sum() / g[used].groupby(d.position[used]).sum())).fillna(0)
+        out[name] = (n + 4 * usual) / (g + 4)
+    return pd.DataFrame(out)
+
+
 def sleeper(b, edges, quant, runs=4000):
     """Full PPR points by round with catches and passing touchdowns beside them, so the phone can apply a league's
     own scoring. The order here is only a starting point: the phone ranks everyone for the league."""
@@ -153,7 +167,10 @@ def sleeper(b, edges, quant, runs=4000):
     t = pd.DataFrame(dict(k=d.full_name, player=d.full_name, pos=d.position, team=d.team, worth=(play * mean).sum(1), games=play.sum(1), status=d.state))
     for i, n in enumerate(('wc', 'div', 'conf', 'sb')):
         t[f'play_{n}'] = play[:, i]; t[f'pts_{n}'] = mean[:, i]; t[f'rec_{n}'] = stat['rec'][:, i]; t[f'ptd_{n}'] = stat['pass_td'][:, i]
-    t = pd.concat([t, factors('draftkings', b, r)], axis=1).sort_values('worth', ascending=False, kind='stable').drop_duplicates('player').reset_index(drop=True)
+        # Chance of the big yardage games some leagues pay a bonus for
+        t[f'rec100_{n}'] = bonus(stat['rec_yd'][:, i], 100, .75) / 3; t[f'rush100_{n}'] = bonus(stat['rush_yd'][:, i], 100, .7) / 3
+        t[f'pass300_{n}'] = np.where(pos == 0, bonus(stat['pass_yd'][:, i], 300, .32) / 3, 0)
+    t = pd.concat([t, rough_plays(d, b['now']), factors('draftkings', b, r)], axis=1).sort_values('worth', ascending=False, kind='stable').drop_duplicates('player').reset_index(drop=True)
     t.insert(0, 'tier', tiers(t.worth.values)); t.insert(0, 'rank', t.index + 1)
     assert len(t) > 60 and t.worth.iloc[59] > 0, 'player list looks wrong'
     t.round(3).to_csv(f'{ROOT}/playoff_sleeper.csv', index=False)
