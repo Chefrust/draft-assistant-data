@@ -60,7 +60,12 @@ td_models = {'td_prob': clf().fit(pw[F], (tds >= 1).astype(int)), 'td2_prob': cl
 g = pd.read_csv(f'{DATA}/games.csv')
 g = g[(g.season == season) & (g.game_type == 'REG')]
 open_weeks = g[g.home_score.isna()].week
-if open_weeks.empty: print('season over'); sys.exit(0)
+if open_weeks.empty:
+    # Week 18 is played. The schedule file still lists it as to come, so mark it played: that tells the app the season is over.
+    sched = pd.read_csv(os.path.join(ROOT, 'schedule.csv'))
+    if (sched.season == season).all():
+        sched.assign(played=1).to_csv(os.path.join(ROOT, 'schedule.csv'), index=False)
+    print('season over'); sys.exit(0)
 week = int(open_weeks.min())
 inj = pd.read_parquet(f'{DATA}/injuries_{season}.parquet')
 out_ids = set(inj[(inj.week == week) & (inj.report_status.isin(['Out']))].gsis_id)
