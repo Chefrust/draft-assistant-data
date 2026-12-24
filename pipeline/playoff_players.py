@@ -10,7 +10,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 WORK = os.environ.get('WORK', f'{ROOT}/work'); DATA = os.environ.get('DATA', f'{ROOT}/work/data')
 POS = ['QB', 'RB', 'WR', 'TE']
 F = eval(re.search(r"F = (\[.*?\])", open(f'{HERE}/run.py').read(), re.S).group(1))
-STATS = {'ppr': 'ppr', 'rec': 'rec', 'rec_yd': 'rec_yd', 'rush_yd': 'rush_yd', 'pass_yd': 'pass_yd'}
+STATS = {'ppr': 'ppr', 'rec': 'rec', 'rec_yd': 'rec_yd', 'rush_yd': 'rush_yd', 'pass_yd': 'pass_yd', 'pass_td': 'pass_td'}
 SUPER_BOWL_INDOOR = {2026: 1}    # Super Bowl LXI is at SoFi Stadium
 reg = lambda: HistGradientBoostingRegressor(learning_rate=.05, max_iter=300, min_samples_leaf=100, l2_regularization=1.0, random_state=1)
 
@@ -18,7 +18,7 @@ reg = lambda: HistGradientBoostingRegressor(learning_rate=.05, max_iter=300, min
 def train(pw):
     """The weekly model from run.py, on finished games."""
     pw = pw[pw.games >= 1].assign(pos_i=lambda d: d.position.map({p: i for i, p in enumerate(POS)}))
-    return {k: reg().fit(d[F], d[c].fillna(0)) for k, c in STATS.items() for d in [pw[pw.att >= 10] if k == 'pass_yd' else pw]}
+    return {k: reg().fit(d[F], d[c].fillna(0)) for k, c in STATS.items() for d in [pw[pw.att >= 10] if k in ('pass_yd', 'pass_td') else pw]}
 
 
 def status(season, through, latest=False):
@@ -95,7 +95,7 @@ def rounds(f, models, sim, games, season):
         for i, c in enumerate(D): x[c] = d[t, i]
         x['d_pos'] = np.select([x.position == p for p in POS], [x[f'd_{p}'] for p in POS])
         out[k] = {s: np.clip(m.predict(x[F]), 0, None) for s, m in models.items()}
-        out[k]['pass_yd'] = np.where(f.position == 'QB', out[k]['pass_yd'], 0)
+        for s in ('pass_yd', 'pass_td'): out[k][s] = np.where(f.position == 'QB', out[k][s], 0)
         for s in STATS: out[k][s] = np.where((f.position == 'QB') & ~f.starter.fillna(False).astype(bool), 0, out[k][s])
         team[k] = dict(implied=tot / 2 + spread / 2, indoor=inside, soft={p: d[:, i] for i, p in enumerate(POS)})
     return out, team
