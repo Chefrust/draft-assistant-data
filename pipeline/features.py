@@ -61,6 +61,28 @@ for (s, team), x in pw.groupby(['season', 'team']):
         rows.append(dict(season=s, team=team, week=wk, vac_tgt=out.tsh.sum(), vac_car=out.csh.sum()))
 vac = pd.DataFrame(rows)
 pw = pw.merge(vac, on=['season', 'team', 'week'], how='left').fillna({'vac_tgt': 0, 'vac_car': 0})
+# the player's place among teammates at his position who are active this week
+SHARES = ['snap', 'car_sh', 'tgt_sh']
+pos_game = pw.groupby(['game_id', 'team', 'position'])
+for c in SHARES:
+    for w in 'el':
+        pw[f'o_{w}_{c}'] = pos_game[f'{w}_{c}'].transform('sum') - pw[f'{w}_{c}'].fillna(0)
+        pw[f'r_{w}_{c}'] = pos_game[f'{w}_{c}'].rank(ascending=False, method='min')
+    # usual share of teammates who are back this week after missing the last game
+    back = (pw.first_back * pw[f'l_{c}'].fillna(0)).rename('v')
+    pw[f'back_{c}'] = back.groupby([pw.game_id, pw.team, pw.position]).transform('sum') - back
+# recent share (last 4 weeks) of teammates at his position who are not active this week
+gone = []
+for (s, team, pos), x in pw[pw.position != 'QB'].groupby(['season', 'team', 'position']):
+    weeks = x.week.astype(int).values; ids, who = np.unique(x.pid.values, return_inverse=True)
+    grid = np.full((len(ids), weeks.max() + 1, len(SHARES)), np.nan); grid[who, weeks] = x[SHARES].fillna(0).values
+    active = np.zeros(grid.shape[:2], bool); active[who, weeks] = True
+    for wk in np.unique(weeks):
+        seen = active[:, max(0, wk - 4):wk]
+        mean = np.nansum(grid[:, max(0, wk - 4):wk], axis=1) / np.maximum(seen.sum(axis=1), 1)[:, None]
+        out = mean[~active[:, wk]].sum(axis=0)
+        gone.append(dict(season=s, team=team, position=pos, week=wk, **{f'gone_{c}': v for c, v in zip(SHARES, out)}))
+pw = pw.merge(pd.DataFrame(gone), on=['season', 'team', 'position', 'week'], how='left')
 # this game's QB and his quality going in
 # Upcoming games have no passes yet: the starter is the QB marked in the upcoming rows.
 pw.loc[pw.get('starter', pd.Series(False, index=pw.index)).fillna(False).astype(bool), 'att'] = 1e-6

@@ -38,7 +38,10 @@ pw['pos_i'] = pw.position.map({'QB': 0, 'RB': 1, 'WR': 2, 'TE': 3})
 F = ['pos_i', 'e_snap', 'l_snap', 'k_snap', 'k_tgt_sh', 'k_car_sh', 'e_tgt_sh', 'l_tgt_sh', 'e_car_sh', 'l_car_sh', 'e_rzt_sh', 'e_rzc_sh', 'e_air_sh',
      'e_ppr', 'l_ppr', 'e_tgt', 'e_car', 'e_gl_car', 'e_att', 'l_att', 'e_pass_yd', 'e_pass_td', 'e_ints', 'e_qb_epa', 'l_qb_epa', 'ypt', 'catch', 'ypc',
      'tdpt', 'tdpc', 'games', 'games_season', 'first_back', 'missed_last', 'vac_tgt', 'vac_car', 'qb_e', 'qb_l', 'qb_games', 'qb_change', 'implied',
-     'spread', 'total', 'home', 'indoor', 'wind', 'temp', 'te_pass_rate', 'te_plays', 'te_pass_epa', 'te_rush_epa', 'd_pos', 'd_pass_epa', 'd_rush_epa', 'd_pts']
+     'spread', 'total', 'home', 'indoor', 'wind', 'temp', 'te_pass_rate', 'te_plays', 'te_pass_epa', 'te_rush_epa', 'd_pos', 'd_pass_epa', 'd_rush_epa', 'd_pts',
+     # his place among active teammates at his position, who is back, who is out (features.py)
+     'o_e_snap', 'o_l_snap', 'r_e_snap', 'r_l_snap', 'o_e_car_sh', 'o_l_car_sh', 'r_e_car_sh', 'r_l_car_sh', 'o_e_tgt_sh', 'o_l_tgt_sh', 'r_e_tgt_sh', 'r_l_tgt_sh',
+     'back_snap', 'back_car_sh', 'back_tgt_sh', 'gone_snap', 'gone_car_sh', 'gone_tgt_sh']
 reg = lambda: HistGradientBoostingRegressor(learning_rate=.05, max_iter=300, min_samples_leaf=100, l2_regularization=1.0, random_state=1)
 models = {'ppr': reg().fit(pw[F], pw.ppr)}
 for col in ['rec', 'rec_yd', 'rush_yd', 'rec_td', 'rush_td']:
