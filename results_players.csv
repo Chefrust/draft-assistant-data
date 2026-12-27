@@ -17163,6 +17163,9 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 16,DEN,Nate Adkins,0,0,0,0,0,0,0,0,0,0,0,0
 16,BUF,Dawson Knox,0,0,0,0,0,0,0,0,0,0,0,0
 16,BUF,Jackson Hawes,0,0,0,0,0,0,0,0,0,0,0,0
+16,IND,Pharaoh Brown,0,0,0,0,0,0,0,0,0,0,0,0
+16,IND,Harrison Bryant,0,0,0,0,0,0,0,0,0,0,0,0
+16,CIN,Andrei Iosivas,0,0,0,0,0,0,0,0,0,0,0,0
 16,CHI,Hayden Large,0,0,0,0,0,0,0,0,0,0,0,0
 16,GB,J. Michael Sturdivant,0,0,0,0,0,0,0,0,0,0,0,0
 16,GB,Tanner Arkin,0,0,0,0,0,0,0,0,0,0,0,0
@@ -17173,11 +17176,17 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 16,SEA,Nick Kallerup,0,0,0,0,0,0,0,0,0,0,0,0
 16,SEA,Tory Horton,0,0,0,0,0,0,0,0,0,0,0,0
 16,LA,Jack Stoll,0,0,0,0,0,0,0,0,0,0,0,0
+16,WAS,John Bates,0,0,0,0,0,0,0,0,0,0,0,0
+16,WAS,Van Jefferson,0,0,0,0,0,0,0,0,0,0,0,0
 16,BUF,Buffalo Bills D/ST,0,0,0,0,0,0,0,0,0,0,0,0
 16,CHI,Chicago Bears D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+16,CIN,Cincinnati Bengals D/ST,0,0,0,0,0,0,0,0,0,0,0,0
 16,DEN,Denver Broncos D/ST,0,0,0,0,0,0,0,0,0,0,0,0
 16,GB,Green Bay Packers D/ST,0,0,0,0,0,0,0,0,0,0,0,0
 16,HOU,Houston Texans D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+16,IND,Indianapolis Colts D/ST,0,0,0,0,0,0,0,0,0,0,0,0
 16,LA,Los Angeles Rams D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+16,MIN,Minnesota Vikings D/ST,0,0,0,0,0,0,0,0,0,0,0,0
 16,PHI,Philadelphia Eagles D/ST,0,0,0,0,0,0,0,0,0,0,0,0
 16,SEA,Seattle Seahawks D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+16,WAS,Washington Commanders D/ST,0,0,0,0,0,0,0,0,0,0,0,0
