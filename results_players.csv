@@ -16752,8 +16752,11 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 16,BAL,Calais Campbell,0,0,0,0,0,0,0,0,0,0,0,0
 16,LA,Matthew Stafford,191,0,2,41,24,0,1,0,0,0,0,0
 16,TEN,Thomas Morstead,0,0,0,0,0,0,0,0,0,0,0,0
+16,NYG,Von Miller,0,0,0,0,0,0,0,0,0,0,0,0
 16,NO,Cameron Jordan,0,0,0,0,0,0,0,0,0,0,0,0
 16,PIT,Cameron Heyward,0,0,0,0,0,0,0,0,0,0,0,0
+16,DET,Bobby Wagner,0,0,0,0,0,0,0,0,0,0,0,0
+16,DET,Kelvin Beachum,0,0,0,0,0,0,0,0,0,0,0,0
 16,KC,Justin Tucker,0,0,0,0,0,0,0,0,0,0,2,3
 16,MIN,Kirk Cousins,231,0,1,36,27,1,1,0,0,1,0,0
 16,MIN,Harrison Smith,0,0,0,0,0,0,0,0,0,0,0,0
@@ -16772,10 +16775,12 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 16,NE,DaQuan Jones,0,0,0,0,0,0,0,0,0,0,0,0
 16,PIT,Chris Boswell,0,0,0,0,0,0,0,0,0,0,0,1
 16,CHI,Cairo Santos,0,0,0,0,0,0,0,0,0,0,0,0
+16,NYG,Shelby Harris,0,0,0,0,0,0,0,0,0,0,0,0
 16,HOU,Jadeveon Clowney,0,0,0,0,0,0,0,0,0,0,0,0
 16,LA,Aaron Donald,0,0,0,0,0,0,0,0,0,0,0,0
 16,SEA,DeMarcus Lawrence,0,0,0,0,0,0,0,0,0,0,0,0
 16,SEA,Jason Myers,0,0,0,0,0,0,0,0,0,0,2,2
+16,NYG,Jameis Winston,26,0,0,3,2,0,0,0,0,0,0,0
 16,HOU,Danielle Hunter,0,0,0,0,0,0,0,0,0,0,0,0
 16,ATL,Za'Darius Smith,0,0,0,0,0,0,0,0,0,0,0,0
 16,CHI,Grady Jarrett,0,0,0,0,0,0,0,0,0,0,0,0
@@ -16790,6 +16795,7 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 16,SEA,Jarran Reed,0,0,0,0,0,0,0,0,0,0,0,0
 16,BAL,Nick Vannett,0,0,0,0,0,0,0,0,0,0,0,0
 16,TB,Miles Killebrew,0,0,0,0,0,0,0,0,0,0,0,0
+16,NYG,DJ Reader,0,0,0,0,0,0,0,0,0,0,0,0
 16,CHI,Kalif Raymond,0,0,0,0,0,0,0,2,7,0,0,0
 16,DEN,Wil Lutz,0,0,0,0,0,0,0,0,0,0,4,4
 16,HOU,Ka'imi Fairbairn,0,0,0,0,0,0,0,0,0,0,1,3
@@ -16807,6 +16813,7 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 16,WAS,Lucas Patrick,0,0,0,0,0,0,0,0,0,0,0,0
 16,NE,Hunter Henry,0,0,0,0,0,0,0,2,17,0,0,0
 16,DAL,Jonathan Bullard,0,0,0,0,0,0,0,0,0,0,0,0
+16,DET,Jared Goff,275,1,0,32,24,0,0,0,0,0,0,0
 16,LA,Tyler Higbee,0,0,0,0,0,0,0,2,24,0,0,0
 16,BAL,Jacoby Brissett,217,1,1,33,22,13,4,0,0,0,0,0
 16,DAL,Kenny Clark,0,0,0,0,0,0,0,0,0,0,0,0
@@ -16817,6 +16824,7 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 16,BAL,Marlon Humphrey,0,0,0,0,0,0,0,0,0,0,0,0
 16,SF,George Kittle,0,0,0,0,0,0,0,2,27,0,0,0
 16,MIN,Aaron Jones,0,0,0,0,0,71,13,3,24,0,0,0
+16,DET,Chuck Clark,0,0,0,0,0,0,0,0,0,0,0,0
 16,DEN,D.J. Jones,0,0,0,0,0,0,0,0,0,0,0,0
 16,MIN,Eric Wilson,0,0,0,0,0,0,0,0,0,0,0,0
 16,LV,Adam Butler,0,0,0,0,0,0,0,0,0,0,0,0
@@ -16844,6 +16852,7 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 16,SEA,Joe Mixon,0,0,0,0,0,13,7,1,4,0,0,0
 16,BUF,Dion Dawkins,0,0,0,0,0,0,0,0,0,0,0,0
 16,NO,Alvin Kamara,0,0,0,0,0,9,2,1,24,1,0,0
+16,NYG,Dawuane Smoot,0,0,0,0,0,0,0,0,0,0,0,0
 16,SEA,Cooper Kupp,0,0,0,0,0,0,0,1,12,0,0,0
 16,TB,Alex Anzalone,0,0,0,0,0,0,0,0,0,0,0,0
 16,TB,Chris Godwin Jr.,0,0,0,0,0,12,1,3,46,0,0,0
@@ -16858,6 +16867,7 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 16,LAC,J.K. Scott,0,0,0,0,0,0,0,0,0,0,0,0
 16,TEN,Jacob Martin,0,0,0,0,0,0,0,0,0,0,0,0
 16,SF,Eddy Pineiro,0,0,0,0,0,0,0,0,0,0,3,3
+16,NYG,Elijah Campbell,0,0,0,0,0,0,0,0,0,0,0,0
 16,WAS,Daniel Ekuale,0,0,0,0,0,0,0,0,0,0,0,0
 16,LV,Folorunso Fatukasi,0,0,0,0,0,0,0,0,0,0,0,0
 16,HOU,Tremon Smith,0,0,0,0,0,0,0,0,0,0,0,0
@@ -16873,8 +16883,10 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 16,LV,Taron Johnson,0,0,0,0,0,0,0,0,0,0,0,0
 16,ARI,Josh Sweat,0,0,0,0,0,0,0,0,0,0,0,0
 16,HOU,Dalton Schultz,0,0,0,0,0,0,0,0,0,0,0,0
+16,DET,D.J. Reed,0,0,0,0,0,0,0,0,0,0,0,0
 16,WAS,Tim Settle,0,0,0,0,0,0,0,0,0,0,0,0
 16,JAX,Foyesade Oluokun,0,0,0,0,0,0,0,0,0,0,0,0
+16,DET,Cedrick Wilson Jr.,0,0,0,0,0,0,0,2,22,0,0,0
 16,GB,Zaire Franklin,0,0,0,0,0,0,0,0,0,0,0,0
 16,JAX,Logan Cooke,0,0,0,0,0,0,0,0,0,0,0,0
 16,WAS,Jeremy Reaves,0,0,0,0,0,0,0,0,0,0,0,0
@@ -16921,6 +16933,7 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 16,JAX,Patrick Mekari,0,0,0,0,0,0,0,0,0,0,0,0
 16,GB,Keisean Nixon,0,0,0,0,0,0,0,0,0,0,0,0
 16,ARI,Mack Wilson,0,0,0,0,0,0,0,0,0,0,0,0
+16,DET,Jack Fox,0,0,0,0,0,0,0,0,0,0,0,0
 16,LV,AJ Cole,0,0,0,0,0,0,0,0,0,0,0,0
 16,TEN,Joey Slye,0,0,0,0,0,0,0,0,0,0,1,1
 16,LAC,Del'Shawn Phillips,0,0,0,0,0,0,0,0,0,0,0,0
@@ -16933,6 +16946,7 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 16,JAX,Jahlani Tavai,0,0,0,0,0,0,0,0,0,0,0,0
 16,NO,Erik McCoy,0,0,0,0,0,0,0,0,0,0,0,0
 16,DEN,Zach Allen,0,0,0,0,0,0,0,0,0,0,0,0
+16,NYG,Devin Singletary,0,0,0,0,0,10,2,0,0,0,0,0
 16,TEN,Tony Pollard,0,0,0,0,0,51,19,5,44,1,0,0
 16,KC,Drue Tranquill,0,0,0,0,0,0,0,0,0,0,0,0
 16,LV,Matt Gay,0,0,0,0,0,0,0,0,0,0,3,4
@@ -16957,6 +16971,7 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 16,NYJ,Troy Reeder,0,0,0,0,0,0,0,0,0,0,0,0
 16,CIN,Drew Sample,0,0,0,0,0,0,0,2,20,0,0,0
 16,BUF,Amani Hooker,0,0,0,0,0,0,0,0,0,0,0,0
+16,DET,Rock Ya-Sin,0,0,0,0,0,0,0,0,0,0,0,0
 16,PIT,DK Metcalf,0,0,0,0,0,0,0,4,47,0,0,0
 16,JAX,Josh Hines-Allen,0,0,0,0,0,0,0,0,0,0,0,0
 16,CHI,Jeffery Simmons,0,0,0,0,0,0,0,0,0,0,0,0
@@ -16973,6 +16988,7 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 16,PIT,Jamel Dean,0,0,0,0,0,0,0,0,0,0,0,0
 16,GB,Josh Jacobs,0,0,0,0,0,29,16,2,7,0,0,0
 16,DAL,Jalen Thompson,0,0,0,0,0,0,0,0,0,0,0,0
+16,DET,Devin White,0,0,0,0,0,0,0,0,0,0,0,0
 16,ATL,Daniel Jones,196,0,1,31,20,0,0,0,0,0,0,0
 16,SF,Nick Bosa,0,0,0,0,0,0,0,0,0,0,0,0
 16,DAL,Quinnen Williams,0,0,0,0,0,0,0,0,0,0,0,0
@@ -16988,6 +17004,7 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 16,DAL,Terence Steele,0,0,0,0,0,0,0,0,0,0,0,0
 16,NO,Juwan Johnson,0,0,0,0,0,0,0,1,42,1,0,0
 16,BAL,Broderick Washington,0,0,0,0,0,0,0,0,0,0,0,0
+16,DET,Khalil Dorsey,0,0,0,0,0,0,0,0,0,0,0,0
 16,BAL,Nnamdi Madubuike,0,0,0,0,0,0,0,0,0,0,0,0
 16,TB,Ben Bredeson,0,0,0,0,0,0,0,0,0,0,0,0
 16,PIT,Rico Dowdle,0,0,0,0,0,20,7,1,11,0,0,0
@@ -17010,6 +17027,7 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 16,ARI,Jedrick Wills,0,0,0,0,0,0,0,0,0,0,0,0
 16,IND,Quez Watkins,0,0,0,0,0,0,0,0,0,0,0,0
 16,CHI,D'Andre Swift,0,0,0,0,0,63,19,2,17,2,0,0
+16,NYG,Malik Harrison,0,0,0,0,0,0,0,0,0,0,0,0
 16,CLE,Grant Delpit,0,0,0,0,0,0,0,0,0,0,0,0
 16,ATL,A.J. Terrell,0,0,0,0,0,0,0,0,0,0,0,0
 16,WAS,K'Lavon Chaisson,0,0,0,0,0,0,0,0,0,0,0,0
@@ -17024,6 +17042,7 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 16,SF,Ashtyn Davis,0,0,0,0,0,0,0,0,0,0,0,0
 16,BAL,Devin Duvernay,0,0,0,0,0,0,0,0,0,0,0,0
 16,PIT,Alex Highsmith,0,0,0,0,0,0,0,0,0,0,0,0
+16,DET,DJ Wonnum,0,0,0,0,0,0,0,0,0,0,0,0
 16,CHI,James Lynch,0,0,0,0,0,0,0,0,0,0,0,0
 16,LAC,Troy Dye,0,0,0,0,0,0,0,0,0,0,0,0
 16,TEN,K.J. Osborn,0,0,0,0,0,0,0,0,0,0,0,0
@@ -17034,6 +17053,7 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 16,MIA,Willie Gay Jr.,0,0,0,0,0,0,0,0,0,0,0,0
 16,WAS,Amik Robertson,0,0,0,0,0,0,0,0,0,0,0,0
 16,KC,Alohi Gilman,0,0,0,0,0,0,0,0,0,0,0,0
+16,NYG,Andrew Thomas,0,0,0,0,0,0,0,0,0,0,0,0
 16,GB,Xavier McKinney,0,0,0,0,0,0,0,0,0,0,0,0
 16,BAL,K'Von Wallace,0,0,0,0,0,0,0,0,0,0,0,0
 16,CLE,Jerry Jeudy,0,0,0,0,0,0,0,1,12,0,0,0
@@ -17055,15 +17075,18 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 16,JAX,Keith Taylor,0,0,0,0,0,0,0,0,0,0,0,0
 16,DEN,Talanoa Hufanga,0,0,0,0,0,0,0,0,0,0,0,0
 16,ARI,Roy Lopez,0,0,0,0,0,0,0,0,0,0,0,0
+16,NYG,Ar'Darius Washington,0,0,0,0,0,0,0,0,0,0,0,0
 16,JAX,Quintin Morris,0,0,0,0,0,0,0,0,0,0,0,0
 16,NYJ,Jordan Meredith,0,0,0,0,0,0,0,0,0,0,0,0
 16,DEN,Jaylen Waddle,0,0,0,0,0,0,0,5,49,0,0,0
 16,PIT,Asante Samuel Jr.,0,0,0,0,0,0,0,0,0,0,0,0
 16,KC,Nick Bolton,0,0,0,0,0,0,0,0,0,0,0,0
+16,DET,Alim McNeill,0,0,0,0,0,0,0,0,0,0,0,0
 16,IND,Camryn Bynum,0,0,0,0,0,0,0,0,0,0,0,0
 16,CLE,Tylan Wallace,0,0,0,0,0,0,0,0,0,0,0,0
 16,KC,Noah Gray,0,0,0,0,0,0,0,1,6,0,0,0
 16,CIN,Tedarrell Slaton,0,0,0,0,0,0,0,0,0,0,0,0
+16,DET,K.J. Britt,0,0,0,0,0,0,0,0,0,0,0,0
 16,ARI,Simi Fehoko,0,0,0,0,0,0,0,2,11,0,0,0
 16,GB,Nick Niemann,0,0,0,0,0,0,0,0,0,0,0,0
 16,GB,Isaiah McDuffie,0,0,0,0,0,0,0,0,0,0,0,0
@@ -17073,6 +17096,7 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 16,HOU,Naquan Jones,0,0,0,0,0,0,0,0,0,0,0,0
 16,CLE,Sam Kamara,0,0,0,0,0,0,0,0,0,0,0,0
 16,DEN,Adam Prentice,0,0,0,0,0,3,1,0,0,0,0,0
+16,DET,Brock Wright,0,0,0,0,0,0,0,1,3,0,0,0
 16,NE,Christian Elliss,0,0,0,0,0,0,0,0,0,0,0,0
 16,WAS,Riley Patterson,0,0,0,0,0,0,0,0,0,0,1,2
 16,NYJ,Kene Nwangwu,0,0,0,0,0,0,0,0,0,0,0,0
@@ -17088,6 +17112,7 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 16,CIN,Ja'Marr Chase,0,0,0,0,0,0,0,5,30,1,0,0
 16,LV,Eric Stokes,0,0,0,0,0,0,0,0,0,0,0,0
 16,CAR,Bobby Brown III,0,0,0,0,0,0,0,0,0,0,0,0
+16,DET,Larry Borom,0,0,0,0,0,0,0,0,0,0,0,0
 16,ATL,Khalil Herbert,0,0,0,0,0,0,0,2,12,0,0,0
 16,KC,Khyiris Tonga,0,0,0,0,0,0,0,0,0,0,0,0
 16,PHI,DeVonta Smith,0,0,0,0,0,0,0,3,44,0,0,0
@@ -17099,9 +17124,12 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 16,ARI,Zaven Collins,0,0,0,0,0,0,0,0,0,0,0,0
 16,CAR,Jaelan Phillips,0,0,0,0,0,0,0,0,0,0,0,0
 16,WAS,Odafe Oweh,0,0,0,0,0,0,0,0,0,0,0,0
+16,DET,Andre Cisco,0,0,0,0,0,0,0,0,0,0,0,0
 16,SF,Osa Odighizuwa,0,0,0,0,0,0,0,0,0,0,0,0
 16,DEN,Mitchell Fraboni,0,0,0,0,0,0,0,0,0,0,0,0
 16,CAR,Tre'von Moehrig,0,0,0,0,0,0,0,0,0,0,0,0
+16,DET,Amon-Ra St. Brown,0,0,0,0,0,0,0,5,104,0,0,0
+16,DET,Derrick Barnes,0,0,0,0,0,0,0,0,0,0,0,0
 16,ATL,Kyle Pitts,0,0,0,0,0,0,0,3,36,0,0,0
 16,JAX,Trevor Lawrence,141,2,1,24,12,20,4,0,0,0,0,0
 16,NO,Travis Etienne,0,0,0,0,0,55,14,1,2,0,0,0
@@ -17114,6 +17142,7 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 16,SEA,Ernest Jones,0,0,0,0,0,0,0,0,0,0,0,0
 16,ARI,Baron Browning,0,0,0,0,0,0,0,0,0,0,0,0
 16,DAL,Javonte Williams,0,0,0,0,0,42,11,1,7,0,0,0
+16,NYG,Jevon Holland,0,0,0,0,0,0,0,0,0,0,0,0
 16,CAR,Tommy Tremble,0,0,0,0,0,-1,1,0,0,0,0,0
 16,DAL,Elijah Garcia,0,0,0,0,0,0,0,0,0,0,0,0
 16,LV,Quay Walker,0,0,0,0,0,0,0,0,0,0,0,0
@@ -17126,6 +17155,7 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 16,DAL,Tyler Goodson,0,0,0,0,0,21,7,1,5,0,0,0
 16,HOU,Reed Blankenship,0,0,0,0,0,0,0,0,0,0,0,0
 16,PHI,Britain Covey,0,0,0,0,0,0,0,0,0,0,0,0
+16,NYG,Josh Sills,0,0,0,0,0,0,0,0,0,0,0,0
 16,TEN,Tony Adams,0,0,0,0,0,0,0,0,0,0,0,0
 16,ARI,Bam Knight,0,0,0,0,0,0,0,0,0,0,0,0
 16,LA,Trent McDuffie,0,0,0,0,0,0,0,0,0,0,0,0
@@ -17137,6 +17167,7 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 16,JAX,Travon Walker,0,0,0,0,0,0,0,0,0,0,0,0
 16,HOU,Derek Stingley Jr.,0,0,0,0,0,0,0,0,0,0,0,0
 16,NO,Chris Olave,0,0,0,0,0,0,0,3,79,1,0,0
+16,DET,Jameson Williams,0,0,0,0,0,6,1,6,94,0,0,0
 16,DAL,Tyler Smith,0,0,0,0,0,0,0,0,0,0,0,0
 16,CAR,Devin Lloyd,0,0,0,0,0,0,0,0,0,0,0,0
 16,HOU,Jalen Pitre,0,0,0,0,0,0,0,0,0,0,0,0
@@ -17147,6 +17178,7 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 16,NE,Marcus Jones,0,0,0,0,0,0,0,0,0,0,0,0
 16,BUF,Terrel Bernard,0,0,0,0,0,0,0,0,0,0,0,0
 16,WAS,Rachaad White,0,0,0,0,0,0,0,1,22,0,0,0
+16,NYG,Micah McFadden,0,0,0,0,0,0,0,0,0,0,0,0
 16,BUF,Khalil Shakir,0,0,0,0,0,0,0,7,103,1,0,0
 16,ARI,Tyler Allgeier,0,0,0,0,0,71,10,2,4,1,0,0
 16,TB,Zyon McCollum,0,0,0,0,0,0,0,0,0,0,0,0
@@ -17184,11 +17216,13 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 16,LA,Nate Landman,0,0,0,0,0,0,0,0,0,0,0,0
 16,TEN,Julius Chestnut,0,0,0,0,0,0,0,0,0,0,0,0
 16,ARI,Jack Gibbens,0,0,0,0,0,0,0,0,0,0,0,0
+16,NYG,Kayvon Thibodeaux,0,0,0,0,0,0,0,0,0,0,0,0
 16,CAR,John Metchie III,0,0,0,0,0,0,0,0,0,0,0,0
 16,LV,Nakobe Dean,0,0,0,0,0,0,0,0,0,0,0,0
 16,WAS,Nick Cross,0,0,0,0,0,0,0,0,0,0,0,0
 16,TEN,Jermaine Johnson II,0,0,0,0,0,0,0,0,0,0,0,0
 16,CLE,Sam Williams,0,0,0,0,0,0,0,0,0,0,0,0
+16,DET,Kerby Joseph,0,0,0,0,0,0,0,0,0,0,0,0
 16,DAL,Brandon Aubrey,0,0,0,0,0,0,0,0,0,0,1,1
 16,NYJ,Garrett Wilson,0,0,0,0,0,0,0,7,126,1,0,0
 16,ATL,Jahan Dotson,0,0,0,0,0,0,0,5,77,0,0,0
@@ -17210,6 +17244,7 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 16,SEA,Charles Cross,0,0,0,0,0,0,0,0,0,0,0,0
 16,ATL,Brian Asamoah II,0,0,0,0,0,0,0,0,0,0,0,0
 16,SF,Brock Purdy,206,0,2,33,20,4,2,0,0,0,0,0
+16,NYG,Isaiah Likely,0,0,0,0,0,0,0,7,96,1,0,0
 16,DAL,Cobie Durant,0,0,0,0,0,0,0,0,0,0,0,0
 16,LA,Kyren Williams,0,0,0,0,0,14,4,6,32,0,0,0
 16,LA,Quentin Lake,0,0,0,0,0,0,0,0,0,0,0,0
@@ -17220,6 +17255,7 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 16,LAC,Charlie Kolar,0,0,0,0,0,0,0,3,44,0,0,0
 16,GB,Skyy Moore,0,0,0,0,0,0,0,1,10,0,0,0
 16,PHI,Erik Ezukanma,0,0,0,0,0,0,0,0,0,0,0,0
+16,NYG,Jordan Stout,0,0,0,0,0,0,0,0,0,0,0,0
 16,BUF,Phidarian Mathis,0,0,0,0,0,0,0,0,0,0,0,0
 16,DEN,Eyioma Uwazurike,0,0,0,0,0,0,0,0,0,0,0,0
 16,TEN,Daniel Bellinger,0,0,0,0,0,0,0,1,1,0,0,0
@@ -17227,6 +17263,7 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 16,NYJ,Breece Hall,0,0,0,0,0,65,21,2,15,0,0,0
 16,NYJ,Dane Belton,0,0,0,0,0,0,0,0,0,0,0,0
 16,GB,Christian Watson,9,0,0,1,1,0,0,4,57,0,0,0
+16,DET,Roger McCreary,0,0,0,0,0,0,0,0,0,0,0,0
 16,HOU,Logan Hall,0,0,0,0,0,0,0,0,0,0,0,0
 16,MIA,Malik Willis,233,0,2,30,17,0,0,0,0,0,0,0
 16,TB,Cade Otton,0,0,0,0,0,0,0,2,26,0,0,0
@@ -17237,6 +17274,7 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 16,LA,Xavier Smith,0,0,0,0,0,0,0,1,5,0,0,0
 16,PHI,Jalen Carter,0,0,0,0,0,0,0,0,0,0,0,0
 16,NO,Colby Wooden,0,0,0,0,0,0,0,0,0,0,0,0
+16,NYG,Zaire Barnes,0,0,0,0,0,0,0,0,0,0,0,0
 16,PHI,Tanner McKee,119,0,0,26,14,5,1,0,0,0,0,0
 16,GB,Carrington Valentine,0,0,0,0,0,0,0,0,0,0,0,0
 16,PIT,Lew Nichols III,0,0,0,0,0,4,1,0,0,0,0,0
@@ -17247,6 +17285,7 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 16,GB,Brenton Cox Jr.,0,0,0,0,0,0,0,0,0,0,0,0
 16,NE,Tommy DeVito,49,0,0,13,9,0,0,0,0,0,0,0
 16,SEA,Brady Russell,0,0,0,0,0,0,0,0,0,0,0,0
+16,NYG,Xavier Gipson,0,0,0,0,0,0,0,1,3,0,0,0
 16,BAL,Trenton Simpson,0,0,0,0,0,0,0,0,0,0,0,0
 16,HOU,Nikko Remigio,0,0,0,0,0,0,0,0,0,0,0,0
 16,NO,Tyree Wilson,0,0,0,0,0,0,0,0,0,0,0,0
@@ -17287,6 +17326,7 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 16,CIN,D.J. Ivey,0,0,0,0,0,0,0,0,0,0,0,0
 16,SF,Brayden Willis,0,0,0,0,0,0,0,0,0,0,0,0
 16,NE,Cory Durden,0,0,0,0,0,0,0,0,0,0,0,0
+16,DET,Trevor Nowaske,0,0,0,0,0,0,0,0,0,0,0,0
 16,ARI,Starling Thomas V,0,0,0,0,0,0,0,0,0,0,0,0
 16,BUF,Tyrell Shavers,0,0,0,0,0,0,0,0,0,0,0,0
 16,GB,Chris Brooks,0,0,0,0,0,0,0,0,0,0,0,0
@@ -17302,17 +17342,22 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 16,CAR,Thomas Incoom,0,0,0,0,0,0,0,0,0,0,0,0
 16,SEA,Emanuel Wilson,0,0,0,0,0,113,24,2,6,0,0,0
 16,MIN,Ivan Pace Jr.,0,0,0,0,0,0,0,0,0,0,0,0
+16,DET,Christian Izien,0,0,0,0,0,0,0,0,0,0,0,0
 16,CIN,Mitchell Tinsley,0,0,0,0,0,0,0,1,4,0,0,0
 16,CAR,Brycen Tremayne,0,0,0,0,0,0,0,1,4,0,0,0
 16,LAC,Caleb Murphy,0,0,0,0,0,0,0,0,0,0,0,0
+16,DET,Jacob Saylors,0,0,0,0,0,3,1,0,0,0,0,0
 16,SEA,Drake Thomas,0,0,0,0,0,0,0,0,0,0,0,0
 16,CHI,Darnell Wright,0,0,0,0,0,0,0,0,0,0,0,0
 16,BUF,Dalton Kincaid,0,0,0,0,0,0,0,7,51,1,0,0
 16,JAX,Brenton Strange,0,0,0,0,0,5,1,3,40,0,0,0
+16,NYG,Jalin Hyatt,0,0,0,0,0,0,0,2,45,0,0,0
+16,DET,Tyler Lacy,0,0,0,0,0,0,0,0,0,0,0,0
 16,TB,Sean Tucker,0,0,0,0,0,125,30,3,4,1,0,0
 16,DEN,Marvin Mims Jr.,0,0,0,0,0,0,0,2,15,0,0,0
 16,KC,Chamarri Conner,0,0,0,0,0,0,0,0,0,0,0,0
 16,ARI,Kei'Trel Clark,0,0,0,0,0,0,0,0,0,0,0,0
+16,NYG,Nic Jones,0,0,0,0,0,0,0,0,0,0,0,0
 16,MIN,Jordan Addison,0,0,0,0,0,-2,1,5,24,0,0,0
 16,KC,Josh Downs,0,0,0,0,0,0,0,2,42,0,0,0
 16,ATL,Sydney Brown,0,0,0,0,0,0,0,0,0,0,0,0
@@ -17325,6 +17370,7 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 16,DAL,Jonathan Mingo,0,0,0,0,0,0,0,0,0,0,0,0
 16,TB,Calijah Kancey,0,0,0,0,0,0,0,0,0,0,0,0
 16,BAL,Zay Flowers,0,0,0,0,0,0,0,5,59,0,0,0
+16,DET,Sam LaPorta,0,0,0,0,0,0,0,3,25,0,0,0
 16,KC,Rashee Rice,0,0,0,0,0,0,0,8,56,1,0,0
 16,TB,Yaya Diaby,0,0,0,0,0,0,0,0,0,0,0,0
 16,ATL,Gervon Dexter Sr.,0,0,0,0,0,0,0,0,0,0,0,0
@@ -17333,7 +17379,9 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 16,GB,Lukas Van Ness,0,0,0,0,0,0,0,0,0,0,0,0
 16,LA,Byron Young,0,0,0,0,0,0,0,0,0,0,0,0
 16,LA,Kobie Turner,0,0,0,0,0,0,0,0,0,0,0,0
+16,DET,Jahmyr Gibbs,0,0,0,0,0,94,25,4,10,2,0,0
 16,PHI,Kelee Ringo,0,0,0,0,0,0,0,0,0,0,0,0
+16,DET,Brian Branch,0,0,0,0,0,0,0,0,0,0,0,0
 16,NYJ,Will McDonald IV,0,0,0,0,0,0,0,0,0,0,0,0
 16,CIN,Isaiah Foskey,0,0,0,0,0,0,0,0,0,0,0,0
 16,NE,Christian Gonzalez,0,0,0,0,0,0,0,0,0,0,0,0
@@ -17344,6 +17392,8 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 16,IND,Anthony Richardson,203,1,4,33,18,83,10,0,0,1,0,0
 16,DAL,Joey Porter Jr.,0,0,0,0,0,0,0,0,0,0,0,0
 16,SEA,Devon Witherspoon,0,0,0,0,0,0,0,0,0,0,0,0
+16,DET,Jake Bates,0,0,0,0,0,0,0,0,0,0,1,2
+16,NYG,Basil Okoye,0,0,0,0,0,0,0,0,0,0,0,0
 16,NO,Charlie Smyth,0,0,0,0,0,0,0,0,0,0,2,2
 16,BAL,T.J. Tampa,0,0,0,0,0,0,0,0,0,0,0,0
 16,ARI,Kalen King,0,0,0,0,0,0,0,0,0,0,0,0
@@ -17355,6 +17405,7 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 16,CIN,Ryan Rehkow,0,0,0,0,0,0,0,0,0,0,0,0
 16,KC,Christian Roland-Wallace,0,0,0,0,0,0,0,0,0,0,0,0
 16,PHI,Carson Steele,0,0,0,0,0,0,0,0,0,0,0,0
+16,NYG,Malik Nabers,0,0,0,0,0,2,1,3,34,0,0,0
 16,LV,Brock Bowers,0,0,0,0,0,1,1,9,99,0,0,0
 16,IND,Laiatu Latu,0,0,0,0,0,0,0,0,0,0,0,0
 16,HOU,Kamari Lassiter,0,0,0,0,0,0,0,0,0,0,0,0
@@ -17364,6 +17415,7 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 16,SF,McKinnley Jackson,0,0,0,0,0,0,0,0,0,0,0,0
 16,NO,Decamerion Richardson,0,0,0,0,0,0,0,0,0,0,0,0
 16,HOU,Cade Stover,0,0,0,0,0,0,0,0,0,0,0,0
+16,DET,Sione Vaki,0,0,0,0,0,10,3,3,17,0,0,0
 16,SF,Jacob Cowing,0,0,0,0,0,3,1,0,0,0,0,0
 16,LAC,Tarheeb Still,0,0,0,0,0,0,0,0,0,0,0,0
 16,WAS,Jordan Magee,0,0,0,0,0,0,0,0,0,0,0,0
@@ -17375,6 +17427,7 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 16,NO,Spencer Rattler,293,3,0,27,18,8,1,0,0,0,0,0
 16,CAR,Chau Smith-Wade,0,0,0,0,0,0,0,0,0,0,0,0
 16,MIA,Jaylin Simpson,0,0,0,0,0,0,0,0,0,0,0,0
+16,NYG,Tyrone Tracy Jr.,0,0,0,0,0,34,10,2,14,0,0,0
 16,MIA,Marcellas Dial Jr.,0,0,0,0,0,0,0,0,0,0,0,0
 16,ATL,Jamal Hill,0,0,0,0,0,0,0,0,0,0,0,0
 16,NO,Khristian Boyd,0,0,0,0,0,0,0,0,0,0,0,0
@@ -17430,6 +17483,7 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 16,GB,Ty'Ron Hopper,0,0,0,0,0,0,0,0,0,0,0,0
 16,GB,Evan Williams,0,0,0,0,0,0,0,0,0,0,0,0
 16,IND,Anthony Gould,0,0,0,0,0,0,0,5,53,0,0,0
+16,NYG,Andru Phillips,0,0,0,0,0,0,0,0,0,0,0,0
 16,CHI,Elijah Jones,0,0,0,0,0,0,0,0,0,0,0,0
 16,KC,Jaden Hicks,0,0,0,0,0,0,0,0,0,0,0,0
 16,PHI,Jeremiah Trotter Jr.,0,0,0,0,0,0,0,0,0,0,0,0
@@ -17446,6 +17500,7 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 16,TEN,Cedric Gray,0,0,0,0,0,0,0,0,0,0,0,0
 16,ATL,Brandon Dorlus,0,0,0,0,0,0,0,0,0,0,0,0
 16,NO,Kool-Aid McKinstry,0,0,0,0,0,0,0,0,0,0,0,0
+16,NYG,Tyler Nubin,0,0,0,0,0,0,0,0,0,0,0,0
 16,GB,Javon Bullard,0,0,0,0,0,0,0,0,0,0,0,0
 16,DEN,Troy Franklin,0,0,0,0,0,0,0,2,37,0,0,0
 16,BUF,Cole Bishop,0,0,0,0,0,0,0,0,0,0,0,0
@@ -17474,6 +17529,7 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 16,CHI,Caleb Williams,120,1,0,28,17,6,5,0,0,0,0,0
 16,CHI,Rome Odunze,0,0,0,0,0,0,0,2,16,1,0,0
 16,CLE,Malachi Corley,0,0,0,0,0,0,0,1,17,0,0,0
+16,NYG,J.J. McCarthy,182,1,0,29,16,5,2,0,0,0,0,0
 16,MIN,Dallas Turner,0,0,0,0,0,0,0,0,0,0,0,0
 16,BAL,David Olajiga,0,0,0,0,0,0,0,0,0,0,0,0
 16,GB,Savion Williams,0,0,0,0,0,0,0,6,105,1,0,0
@@ -17554,6 +17610,7 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 16,CHI,Kyle Monangai,0,0,0,0,0,54,13,2,9,0,0,0
 16,TB,Tez Johnson,0,0,0,0,0,0,0,1,-4,0,0,0
 16,WAS,Jacory Croskey-Merritt,0,0,0,0,0,128,23,1,14,1,0,0
+16,NYG,Korie Black,0,0,0,0,0,0,0,0,0,0,0,0
 16,SF,Connor Colby,0,0,0,0,0,0,0,0,0,0,0,0
 16,CLE,Adin Huntington,0,0,0,0,0,0,0,0,0,0,0,0
 16,BAL,Gage Larvadain,0,0,0,0,0,0,0,1,6,0,0,0
@@ -17584,6 +17641,7 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 16,MIN,Zemaiah Vaughn,0,0,0,0,0,0,0,0,0,0,0,0
 16,MIN,Ben Yurosek,0,0,0,0,0,0,0,0,0,0,0,0
 16,TEN,Xavier Restrepo,0,0,0,0,0,0,0,4,30,0,0,0
+16,NYG,Ben Sauls,0,0,0,0,0,0,0,0,0,0,1,2
 16,ARI,Ke'Shawn Williams,0,0,0,0,0,0,0,0,0,0,0,0
 16,NE,Corey Kiner,0,0,0,0,0,24,9,0,0,0,0,0
 16,SF,Sebastian Valdez,0,0,0,0,0,0,0,0,0,0,0,0
@@ -17616,12 +17674,15 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 16,CLE,Shedeur Sanders,232,1,0,37,23,14,4,0,0,0,0,0
 16,KC,Nohl Williams,0,0,0,0,0,0,0,0,0,0,0,0
 16,TEN,Cam Ward,225,0,1,35,20,15,3,0,0,0,0,0
+16,NYG,Abdul Carter,0,0,0,0,0,0,0,0,0,0,0,0
 16,CLE,Mason Graham,0,0,0,0,0,0,0,0,0,0,0,0
 16,BAL,Malaki Starks,0,0,0,0,0,0,0,0,0,0,0,0
 16,GB,Anthony Campbell,0,0,0,0,0,0,0,0,0,0,0,0
+16,NYG,Darius Alexander,0,0,0,0,0,0,0,0,0,0,0,0
 16,ARI,Walter Nolen,0,0,0,0,0,0,0,0,0,0,0,0
 16,PHI,Jihaad Campbell,0,0,0,0,0,0,0,0,0,0,0,0
 16,BUF,Deone Walker,0,0,0,0,0,0,0,0,0,0,0,0
+16,NYG,Cam Skattebo,0,0,0,0,0,16,5,2,7,0,0,0
 16,NE,Craig Woodson,0,0,0,0,0,0,0,0,0,0,0,0
 16,JAX,Bhayshul Tuten,0,0,0,0,0,55,15,0,0,1,0,0
 16,CIN,Jack Kiser,0,0,0,0,0,0,0,0,0,0,0,0
@@ -17639,6 +17700,7 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 16,PHI,Andrew Mukuba,0,0,0,0,0,0,0,0,0,0,0,0
 16,TEN,Oluwafemi Oladejo,0,0,0,0,0,0,0,0,0,0,0,0
 16,CIN,Shemar Stewart,0,0,0,0,0,0,0,0,0,0,0,0
+16,DET,Ahmed Hassanein,0,0,0,0,0,0,0,0,0,0,0,0
 16,CLE,Quinshon Judkins,0,0,0,0,0,36,9,1,4,0,0,0
 16,CIN,Dohnte Meyers,0,0,0,0,0,3,1,1,2,0,0,0
 16,DAL,Caleb Downs,0,0,0,0,0,0,0,0,0,0,0,0
@@ -17683,6 +17745,7 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 16,CLE,Denzel Boston,0,0,0,0,0,0,0,5,79,1,0,0
 16,WAS,Antonio Williams,0,0,0,0,0,0,0,5,103,1,0,0
 16,NO,Oscar Delp,0,0,0,0,0,0,0,0,0,0,0,0
+16,NYG,Malachi Fields,0,0,0,0,0,0,0,1,9,0,0,0
 16,IND,AJ Haulcy,0,0,0,0,0,0,0,0,0,0,0,0
 16,ATL,Zachariah Branch,0,0,0,0,0,0,0,4,39,0,0,0
 16,TB,Ted Hurst III,0,0,0,0,0,0,0,5,51,0,0,0
@@ -17705,8 +17768,10 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 16,CHI,Keyshaun Elliott,0,0,0,0,0,0,0,0,0,0,0,0
 16,NO,Lorenzo Styles Jr.,0,0,0,0,0,0,0,0,0,0,0,0
 16,TB,Bauer Sharp,0,0,0,0,0,0,0,1,0,0,0,0
+16,NYG,Bobby Jamison-Travis,0,0,0,0,0,0,0,0,0,0,0,0
 16,MIA,Kaytron Allen,0,0,0,0,0,25,7,0,0,1,0,0
 16,JAX,Josh Cameron,0,0,0,0,0,0,0,0,0,0,0,0
+16,NYG,Jack Kelly,0,0,0,0,0,0,0,0,0,0,0,0
 16,NE,Namdi Obiazor,0,0,0,0,0,0,0,0,0,0,0,0
 16,ATL,Harold Perkins Jr.,0,0,0,0,0,0,0,0,0,0,0,0
 16,CIN,Jack Endries,0,0,0,0,0,0,0,2,12,0,0,0
@@ -17738,8 +17803,10 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 16,PIT,Robert Spears-Jennings,0,0,0,0,0,0,0,0,0,0,0,0
 16,LA,Wesley Bailey,0,0,0,0,0,0,0,0,0,0,0,0
 16,HOU,Kayden McDonald,0,0,0,0,0,0,0,0,0,0,0,0
+16,DET,Derrick Moore,0,0,0,0,0,0,0,0,0,0,0,0
 16,BUF,Kaleb Elarms-Orr,0,0,0,0,0,0,0,0,0,0,0,0
 16,NE,Erick Hunter,0,0,0,0,0,0,0,0,0,0,0,0
+16,NYG,Colton Hood,0,0,0,0,0,0,0,0,0,0,0,0
 16,HOU,Wade Woodaz,0,0,0,0,0,0,0,0,0,0,0,0
 16,ATL,Avieon Terrell,0,0,0,0,0,0,0,0,0,0,0,0
 16,CLE,Emmanuel McNeil-Warren,0,0,0,0,0,0,0,0,0,0,0,0
@@ -17755,6 +17822,7 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 16,TB,Josiah Trotter,0,0,0,0,0,0,0,0,0,0,0,0
 16,JAX,Nate Boerkircher,0,0,0,0,0,0,0,1,14,0,0,0
 16,TEN,Keldric Faulk,0,0,0,0,0,0,0,0,0,0,0,0
+16,NYG,Arvell Reese,0,0,0,0,0,0,0,0,0,0,0,0
 16,LA,Max Klare,0,0,0,0,0,0,0,0,0,0,0,0
 16,NYJ,Omar Cooper Jr.,0,0,0,0,0,0,0,4,62,1,0,0
 16,IND,Bryce Boettcher,0,0,0,0,0,0,0,0,0,0,0,0
@@ -17821,6 +17889,12 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 16,NE,Eli Raridon,0,0,0,0,0,0,0,0,0,0,0,0
 16,NE,Cameron Latu,0,0,0,0,0,0,0,0,0,0,0,0
 16,NE,Jack Westover,0,0,0,0,0,0,0,0,0,0,0,0
+16,DET,Tyler Conklin,0,0,0,0,0,0,0,0,0,0,0,0
+16,DET,Tay Martin,0,0,0,0,0,0,0,0,0,0,0,0
+16,DET,Lucky Jackson,0,0,0,0,0,0,0,0,0,0,0,0
+16,NYG,Patrick Ricard,0,0,0,0,0,0,0,0,0,0,0,0
+16,NYG,Chris Manhertz,0,0,0,0,0,0,0,0,0,0,0,0
+16,NYG,Theo Johnson,0,0,0,0,0,0,0,0,0,0,0,0
 16,KC,Jake Briningstool,0,0,0,0,0,0,0,0,0,0,0,0
 16,KC,Andrew Armstrong,0,0,0,0,0,0,0,0,0,0,0,0
 16,SF,Brandin Cooks,0,0,0,0,0,0,0,0,0,0,0,0
@@ -17845,6 +17919,7 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 16,CLE,Cleveland Browns D/ST,0,0,0,0,0,0,0,0,0,1,0,0
 16,DAL,Dallas Cowboys D/ST,0,0,0,0,0,0,0,0,0,0,0,0
 16,DEN,Denver Broncos D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+16,DET,Detroit Lions D/ST,0,0,0,0,0,0,0,0,0,0,0,0
 16,GB,Green Bay Packers D/ST,0,0,0,0,0,0,0,0,0,0,0,0
 16,HOU,Houston Texans D/ST,0,0,0,0,0,0,0,0,0,0,0,0
 16,IND,Indianapolis Colts D/ST,0,0,0,0,0,0,0,0,0,0,0,0
@@ -17857,6 +17932,7 @@ week,team,name,pass_yds,pass_tds,ints,pass_att,pass_cmp,rush_yds,rush_att,rec,re
 16,MIN,Minnesota Vikings D/ST,0,0,0,0,0,0,0,0,0,0,0,0
 16,NE,New England Patriots D/ST,0,0,0,0,0,0,0,0,0,0,0,0
 16,NO,New Orleans Saints D/ST,0,0,0,0,0,0,0,0,0,0,0,0
+16,NYG,New York Giants D/ST,0,0,0,0,0,0,0,0,0,0,0,0
 16,NYJ,New York Jets D/ST,0,0,0,0,0,0,0,0,0,0,0,0
 16,PHI,Philadelphia Eagles D/ST,0,0,0,0,0,0,0,0,0,0,0,0
 16,PIT,Pittsburgh Steelers D/ST,0,0,0,0,0,0,0,0,0,0,0,0
